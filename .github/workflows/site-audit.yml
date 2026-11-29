@@ -9,6 +9,7 @@ on:
       - redesign/new-ia-content-20261127
       - redesign/norva-labplus-20261129
       - fix/manual-audit-2026-11-26
+      - fix/norva-content-audio-20261129
     paths:
       - ".github/workflows/site-audit.yml"
       - "audit/**"
