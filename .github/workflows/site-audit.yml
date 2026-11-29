@@ -7,6 +7,7 @@ on:
       - redesign/norva-world-v1
       - redesign/deep-water-gallery-v2
       - redesign/new-ia-content-20261127
+      - redesign/norva-labplus-20261129
       - fix/manual-audit-2026-11-26
     paths:
       - ".github/workflows/site-audit.yml"
@@ -56,7 +57,7 @@ jobs:
             'index.html','about.html','development-services.html','experiments.html','body-speech-mind.html','contact.html',
             'antmonologue.html','photography.html','documentary.html','documentary-film.html','archive.html',
             'experiment-water.html','experiment-tide.html','experiment-sound.html','experiment-field.html',
-            'product-content-engine.html','product-document-converter.html','product-video-engine.html','product-hmc-mind.html',
+            'product-content-engine.html','product-document-converter.html','product-video-engine.html','product-hmc-mind.html','one-thing.html','city-to-mountain.html',
             'service-short-video.html','service-long-video.html','service-course-video.html','service-subtitles.html','service-ai-voice.html','service-audio-post.html','service-knowledge-documents.html'
           ];
           const browser = await chromium.launch({headless:true,args:['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']});
@@ -94,21 +95,19 @@ jobs:
                     oneThing:!!document.querySelector('[data-onething]'),
                     externalFonts:performance.getEntriesByType('resource').filter(x=>/fonts\.(googleapis|gstatic)\.com/i.test(x.name)).map(x=>x.name)
                   }));
-                  if(homeState.height>homeState.viewport+1) item.pageErrors.push('Homepage should fit one viewport: '+JSON.stringify(homeState));
+                  if(width>760&&homeState.height>homeState.viewport+1) item.pageErrors.push('Desktop homepage should fit one viewport: '+JSON.stringify(homeState));
                   if(!homeState.canvas || !homeState.canvasRect || homeState.canvasRect.width<100 || homeState.canvasRect.height<100) item.pageErrors.push('Homepage water canvas is missing or has no dimensions: '+JSON.stringify(homeState));
                   if(homeState.starNodes!==5) item.pageErrors.push('Homepage must contain five direct star-map links: '+homeState.starNodes);
                   if(homeState.starHitWidths.some(w=>w<44)) item.pageErrors.push('Star map touch target is smaller than 44px: '+JSON.stringify(homeState.starHitWidths));
                   if(!homeState.oneThing) item.pageErrors.push('Homepage ONETHING module is missing');
                   if(!homeState.onethingTitle||!homeState.onethingReveal||!homeState.onethingMeaning) item.pageErrors.push('ONETHING full daily content is incomplete');
-                  if(homeState.onethingLinks!==0) item.pageErrors.push('ONETHING must not link to a separate page');
+                  if(homeState.onethingLinks!==1) item.pageErrors.push('Homepage ONETHING must link to the unified internal experience: '+homeState.onethingLinks);
                   await page.locator('#waterCanvas').dispatchEvent('pointerdown',{clientX:width/2,clientY:450});
                   await page.waitForTimeout(100);
                   const rippleState=await page.evaluate(()=>({count:Number(document.querySelector('#waterCanvas')?.dataset.rippleCount||0),keywordVisible:!!document.querySelector('[data-onething-keyword]:not([hidden])')}));
                   if(rippleState.count<1||rippleState.keywordVisible) item.pageErrors.push('Homepage water ripple should render without a floating truncated keyword: '+JSON.stringify(rippleState));
-                  await page.locator('[data-water-sound]').click();
-                  const soundOn=await page.locator('[data-water-sound]').innerText();
-                  await page.locator('[data-water-sound]').click();
-                  if(soundOn!=='水声 · ON') item.pageErrors.push('Homepage water sound switch failed: '+soundOn);
+                  const soundState=await page.locator('[data-water-sound]').evaluate(el=>({text:el.innerText,disabled:el.disabled,title:el.title}));
+                  if(!soundState.disabled||!soundState.text.includes('待接入')) item.pageErrors.push('Homepage water sound must remain safely disabled until its licensed recording is installed: '+JSON.stringify(soundState));
                   if(homeState.topMenu) item.pageErrors.push('Homepage must not display a top menu');
                   if(homeState.externalFonts.length) item.pageErrors.push('External font requests detected: '+JSON.stringify(homeState.externalFonts));
                 }
@@ -223,7 +222,7 @@ jobs:
                   await page.screenshot({path:'audit-output/screenshots/'+path.replace('.html','')+'-'+width+'.png',fullPage:true,animations:'disabled'});
                 }
                 if(width===1440 && path==='index.html') {
-                  const expected=['about','development','experiments','body-mind','contact'];
+                  const expected=['about','services','experiments','field','contact'];
                   const actual=await page.locator('[data-star-room]').evaluateAll(nodes=>nodes.map(n=>n.dataset.starRoom));
                   if(expected.some(x=>!actual.includes(x))||actual.length!==5) item.pageErrors.push('Star map destinations mismatch: '+JSON.stringify(actual));
                 }

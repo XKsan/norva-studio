@@ -95,7 +95,7 @@ jobs:
           console.log(JSON.stringify({before,after},null,2));
           if(before.documentHeight<=before.viewport.height || before.bodyOverflow==='hidden' || before.waterOverflow==='hidden' || before.category.top<before.tagline.bottom || before.map.top<before.meaning.bottom || before.sparkleDisplay==='none' || before.sparkleDuration!=='8.4s' || before.sparkleDelay!=='0s' || before.labelSize!==22 || after.scrollY<=0 || !after.hintVisible || !after.scrollbarNeeded) process.exitCode=1;
           const js=readFileSync('world.js','utf8');
-          if(!/noiseFilter\.frequency\.value=1200/.test(js)||!/setTargetAtTime\(\.2,audio\.currentTime,\.25\)/.test(js)) { console.error('Water audio gain/filter settings not updated'); process.exitCode=1; }
+          if(!/AudioContext|webkitAudioContext/.test(js)||!/水滴与泉流 · OFF/.test(js)||!/waterMaster\.gain/.test(js)) { console.error('Homepage generated water ambience implementation is missing'); process.exitCode=1; }
           await browser.close();
           EOF
       - name: Upload mobile screenshots

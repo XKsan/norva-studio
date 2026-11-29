@@ -35,7 +35,7 @@ jobs:
             'index.html','about.html','development-services.html','experiments.html','body-speech-mind.html','contact.html',
             'antmonologue.html','photography.html','documentary.html','documentary-film.html','archive.html',
             'experiment-water.html','experiment-tide.html','experiment-sound.html','experiment-field.html',
-            'product-content-engine.html','product-document-converter.html','product-video-engine.html','product-hmc-mind.html',
+            'product-content-engine.html','product-document-converter.html','product-video-engine.html','product-hmc-mind.html','one-thing.html','city-to-mountain.html',
             'service-short-video.html','service-long-video.html','service-course-video.html',
             'service-subtitles.html','service-ai-voice.html','service-audio-post.html','service-knowledge-documents.html'
           ];
@@ -123,7 +123,7 @@ jobs:
                 if(route==='contact.html'&&(!state.bodyText.includes('tbmax.in@hotmail.com')||!state.bodyText.includes('HMC-NORVA')))item.pageErrors.push('Contact details missing');
                 if(route==='index.html'){
                   if(state.navCount!==0||state.topMenu)item.pageErrors.push('Homepage must not show a top menu');
-                  if(!state.waterCanvas||state.starNodes!==5||!state.oneThing||!state.oneThingTitle||!state.oneThingTitleZh||!state.oneThingReveal||!state.oneThingRevealZh||!state.oneThingMeaning||!state.oneThingMeaningZh||state.oneThingLinks!==0)item.pageErrors.push('Homepage water, star map or bilingual ONETHING structure is incomplete');
+                  if(!state.waterCanvas||state.starNodes!==5||!state.oneThing||!state.oneThingTitle||!state.oneThingTitleZh||!state.oneThingReveal||!state.oneThingRevealZh||!state.oneThingMeaning||!state.oneThingMeaningZh||state.oneThingLinks!==1)item.pageErrors.push('Homepage water, star map or bilingual ONETHING structure is incomplete');
                   if(state.starHitWidths.some(w=>w<44))item.pageErrors.push('Star map touch target smaller than 44px: '+JSON.stringify(state.starHitWidths));
                 }
                 item.viewports.push({...state,httpStatus:response?.status()??null,horizontalOverflow:state.scrollWidth>width+1||state.bodyWidth>width+1,imageFailures});
@@ -132,7 +132,7 @@ jobs:
                   await page.waitForTimeout(100);
                   const ripple=await page.evaluate(()=>Number(document.querySelector('#waterCanvas')?.dataset.rippleCount||0));
                   if(ripple<1)item.pageErrors.push('Homepage water ripple interaction failed: no ripple was registered');
-                  await page.locator('[data-water-sound]').click();const soundOn=await page.locator('[data-water-sound]').innerText();await page.locator('[data-water-sound]').click();if(soundOn!=='水声 · ON')item.pageErrors.push('Homepage water sound switch failed');
+                  await page.locator('[data-water-sound]').click();const soundOn=await page.locator('[data-water-sound]').innerText();await page.locator('[data-water-sound]').click();const soundState=await page.locator('[data-water-sound]').evaluate(el=>({text:el.innerText,disabled:el.disabled}));if(!soundState.disabled||!soundState.text.includes('待接入'))item.pageErrors.push('Homepage water ambience must remain disabled until the licensed field recording is installed: '+JSON.stringify(soundState));
                 }
                 if(width===1440 && route==='experiment-sound.html'){
                   await page.context().grantPermissions(['microphone'],{origin:new URL(base).origin});
@@ -169,11 +169,11 @@ jobs:
                        sparkleDuration:getComputedStyle(n.querySelector('.sparkle')).animationDuration,
                        sparkleDelay:getComputedStyle(n.querySelector('.sparkle')).animationDelay
                     })));
-                    const expectedColors={about:'rgb(159, 222, 210)',development:'rgb(217, 154, 145)',experiments:'rgb(145, 185, 232)','body-mind':'rgb(216, 189, 130)',contact:'rgb(185, 166, 223)'};
+                    const expectedColors={about:'rgb(159, 222, 210)',services:'rgb(216, 189, 130)',experiments:'rgb(145, 185, 232)',field:'rgb(217, 154, 145)',contact:'rgb(185, 166, 223)'};
                     const colorMap=Object.fromEntries(mobileStarMap.map(n=>[n.id,n.color]));
                     const colorsMatch=mobileStarMap.length===5&&Object.entries(expectedColors).every(([id,color])=>colorMap[id]===color);
                     const labelsRemain22px=mobileStarMap.length===5&&mobileStarMap.every(n=>n.labelSize===22);
-                    const expectedDelays={about:'0s',development:'-1.68s',experiments:'-3.36s','body-mind':'-5.04s',contact:'-6.72s'};
+                    const expectedDelays={about:'0s',services:'-1.68s',experiments:'-3.36s',field:'-5.04s',contact:'-6.72s'};
                     const sparklesVisible=mobileStarMap.length===5&&mobileStarMap.every(n=>n.sparkleDisplay!=='none'&&n.sparkleDuration==='8.4s'&&expectedDelays[n.id]===n.sparkleDelay);
                     item.mobileStarMap={nodes:mobileStarMap,colorsMatch,labelsRemain22px,sparklesVisible,passed:colorsMatch&&labelsRemain22px&&sparklesVisible};
                     if(!item.mobileStarMap.passed)item.pageErrors.push('390px mobile star-map palette, sparkle animation or preserved mobile presentation failed: '+JSON.stringify(item.mobileStarMap));

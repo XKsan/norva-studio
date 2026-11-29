@@ -22,7 +22,8 @@
       "description": "原创 IP 短片",
       "video": "assets/videos/original-ip/001.mp4",
       "ratio": "9:16",
-      "status": "real"
+      "status": "real",
+      "poster": "assets/images/works/original-ip/original-ip-cover.webp"
     },
     {
       "id": "002",
@@ -30,7 +31,8 @@
       "description": "原创 IP 短片",
       "video": "assets/videos/original-ip/002.mp4",
       "ratio": "9:16",
-      "status": "real"
+      "status": "real",
+      "poster": "assets/images/works/original-ip/original-ip-cover.webp"
     },
     {
       "id": "003",
@@ -38,7 +40,8 @@
       "description": "原创 IP 短片",
       "video": "assets/videos/original-ip/003.mp4",
       "ratio": "9:16",
-      "status": "real"
+      "status": "real",
+      "poster": "assets/images/works/original-ip/original-ip-cover.webp"
     }
   ]
 }
