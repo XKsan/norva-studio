@@ -1,6 +1,6 @@
 {
   "status": "mixed_real_and_temporary_assets",
-  "replacement_rule": "真实素材接入后保持既有引用路径；新增素材登记 id、path、status（temporary/real）与 replacement_note。未使用的旧占位文件暂时保留，完成全站引用审计后再决定是否清理。 Audio source and license are recorded in this manifest; the local MP3 must be added before enabling playback in production.",
+  "replacement_rule": "Audio: homepage water ambience is generated in real time with the Web Audio API; no external recording or audio file is required.",
   "video_policy": {
     "principle": "Small original IP videos and short documentary previews are stored in this GitHub repository; full-length documentary masters may be hosted externally when appropriate.",
     "github": "Store all three small 9:16 original IP videos and lightweight documentary preview clips directly in the repository. Do not store large full-length masters.",
@@ -293,5 +293,12 @@
     "assets/data/documentary.json",
     "assets/data/field-notes.json"
   ],
-  "platform_links": "Only publish Xiaohongshu, TikTok and WeChat Channels URLs after the user supplies the exact account URLs."
+  "platform_links": "Only publish Xiaohongshu, TikTok and WeChat Channels URLs after the user supplies the exact account URLs.",
+  "audio": {
+    "id": "home-water-audio-001",
+    "path": "world.js",
+    "status": "generated",
+    "source": "Original procedural synthesis by NORVA LAB+ using Web Audio API: filtered noise bed and randomized tonal droplet events.",
+    "license": "Original generated sound design; no third-party recording."
+  }
 }
