@@ -47,9 +47,7 @@ let waterAudio=null,soundOn=false;
 const sound=$('[data-water-sound]');
 if(sound){
  waterAudio=new Audio('assets/audio/water-droplets.mp3');
- waterAudio.preload='metadata';waterAudio.loop=true;waterAudio.volume=.34;sound.disabled=true;sound.textContent='水滴与泉流 · 待接入';
- waterAudio.addEventListener('canplay',()=>{sound.disabled=false;sound.textContent='水滴与泉流 · OFF';sound.title='播放真实水滴与泉流环境声';});
- waterAudio.addEventListener('error',()=>{sound.dataset.audioUnavailable='true';sound.disabled=true;sound.textContent='水滴与泉流 · 待接入';sound.title='真实水滴与泉流音频素材尚未接入';});
+ waterAudio.preload='none';waterAudio.loop=true;waterAudio.volume=.34;sound.disabled=true;sound.textContent='水滴与泉流 · 待接入';sound.title='真实山地溪流录音接入后启用';
  sound.addEventListener('click',async()=>{
   if(!soundOn){
    try{await waterAudio.play();soundOn=true;sound.textContent='水滴与泉流 · ON';sound.setAttribute('aria-pressed','true');}
