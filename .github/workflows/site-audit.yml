@@ -9,6 +9,7 @@ on:
       - redesign/new-ia-content-20261127
       - redesign/norva-labplus-20261129
       - fix/manual-audit-2026-11-26
+      - fix/norva-content-audio-20261129
     paths:
       - ".github/workflows/site-audit.yml"
       - "audit/**"
@@ -106,8 +107,7 @@ jobs:
                   await page.waitForTimeout(100);
                   const rippleState=await page.evaluate(()=>({count:Number(document.querySelector('#waterCanvas')?.dataset.rippleCount||0),keywordVisible:!!document.querySelector('[data-onething-keyword]:not([hidden])')}));
                   if(rippleState.count<1||rippleState.keywordVisible) item.pageErrors.push('Homepage water ripple should render without a floating truncated keyword: '+JSON.stringify(rippleState));
-                  const soundState=await page.locator('[data-water-sound]').evaluate(el=>({text:el.innerText,disabled:el.disabled,title:el.title}));
-                  if(!soundState.disabled||!soundState.text.includes('待接入')) item.pageErrors.push('Homepage water sound must remain safely disabled until its licensed recording is installed: '+JSON.stringify(soundState));
+                  await page.locator('[data-water-sound]').click();const soundOn=await page.locator('[data-water-sound]').innerText();const pressedOn=await page.locator('[data-water-sound]').getAttribute('aria-pressed');await page.locator('[data-water-sound]').click();const soundOff=await page.locator('[data-water-sound]').innerText();if(soundOn!=='水声 · ON'||pressedOn!=='true'||soundOff!=='水声 · OFF') item.pageErrors.push('Homepage original water sound toggle failed: '+JSON.stringify({soundOn,pressedOn,soundOff}));
                   if(homeState.topMenu) item.pageErrors.push('Homepage must not display a top menu');
                   if(homeState.externalFonts.length) item.pageErrors.push('External font requests detected: '+JSON.stringify(homeState.externalFonts));
                 }

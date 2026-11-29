@@ -132,7 +132,7 @@ jobs:
                   await page.waitForTimeout(100);
                   const ripple=await page.evaluate(()=>Number(document.querySelector('#waterCanvas')?.dataset.rippleCount||0));
                   if(ripple<1)item.pageErrors.push('Homepage water ripple interaction failed: no ripple was registered');
-                  await page.locator('[data-water-sound]').click();const soundOn=await page.locator('[data-water-sound]').innerText();await page.locator('[data-water-sound]').click();const soundState=await page.locator('[data-water-sound]').evaluate(el=>({text:el.innerText,disabled:el.disabled}));if(!soundState.disabled||!soundState.text.includes('待接入'))item.pageErrors.push('Homepage water ambience must remain disabled until the licensed field recording is installed: '+JSON.stringify(soundState));
+                  await page.locator('[data-water-sound]').click();const soundOn=await page.locator('[data-water-sound]').innerText();const pressedOn=await page.locator('[data-water-sound]').getAttribute('aria-pressed');await page.locator('[data-water-sound]').click();const soundOff=await page.locator('[data-water-sound]').innerText();if(soundOn!=='水声 · ON'||pressedOn!=='true'||soundOff!=='水声 · OFF')item.pageErrors.push('Homepage original water sound toggle failed: '+JSON.stringify({soundOn,pressedOn,soundOff}));
                 }
                 if(width===1440 && route==='experiment-sound.html'){
                   await page.context().grantPermissions(['microphone'],{origin:new URL(base).origin});
