@@ -222,7 +222,7 @@ jobs:
                   await page.screenshot({path:'audit-output/screenshots/'+path.replace('.html','')+'-'+width+'.png',fullPage:true,animations:'disabled'});
                 }
                 if(width===1440 && path==='index.html') {
-                  const expected=['about','development','experiments','body-mind','contact'];
+                  const expected=['about','services','experiments','field','contact'];
                   const actual=await page.locator('[data-star-room]').evaluateAll(nodes=>nodes.map(n=>n.dataset.starRoom));
                   if(expected.some(x=>!actual.includes(x))||actual.length!==5) item.pageErrors.push('Star map destinations mismatch: '+JSON.stringify(actual));
                 }
