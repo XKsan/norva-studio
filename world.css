@@ -224,3 +224,9 @@ body.lightbox-open{overflow:hidden}
 .mini-glyph{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;flex:0 0 22px;color:var(--water);font:13px var(--mono);opacity:.85}
 .service-links .link-arrow:nth-child(2) .mini-glyph{color:#d8bd82}
 .service-links .link-arrow:nth-child(3) .mini-glyph{color:#91b9e8}
+
+.study-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.study-note{padding-top:18px;border-top:1px solid var(--line)}
+.study-note h2{font-size:16px!important;margin:15px 0 8px!important}
+.study-note p{font-size:11px;line-height:2;color:var(--muted);margin:0;max-width:360px}
+@media(max-width:760px){.study-notes{grid-template-columns:1fr;gap:24px}}
