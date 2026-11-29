@@ -230,3 +230,6 @@ body.lightbox-open{overflow:hidden}
 .study-note h2{font-size:16px!important;margin:15px 0 8px!important}
 .study-note p{font-size:11px;line-height:2;color:var(--muted);margin:0;max-width:360px}
 @media(max-width:760px){.study-notes{grid-template-columns:1fr;gap:24px}}
+
+.home-screen .onething .meaning{display:none}
+.home-screen .home-subline{display:none}
