@@ -43,23 +43,50 @@ if(one){fetch('assets/onething/today.json',{cache:'no-store'}).then(r=>r.ok?r.js
 $$('[data-random-explore]').forEach(b=>b.addEventListener('click',()=>{const urls=['about.html','development-services.html','body-speech-mind.html','antmonologue.html','photography.html','documentary.html','archive.html','experiment-water.html','experiment-tide.html','experiment-sound.html','experiment-field.html'];location.href=urls[Math.floor(Math.random()*urls.length)]}));
 const breath=$('[data-breath]');if(breath){const orb=$('.breath-orb',breath),label=$('[data-breath-label]',breath),button=$('button',breath);let timer=null,phase=0;const stop=()=>{clearTimeout(timer);timer=null;orb.classList.remove('active');orb.textContent='4 / 6';label.textContent='准备好时，开始一次呼吸';button.textContent='开始一次呼吸'};const cycle=()=>{const inhale=phase%2===0;label.textContent=inhale?'吸气 · 4 秒':'呼气 · 6 秒';orb.textContent=inhale?'吸气':'呼气';phase++;timer=setTimeout(cycle,inhale?4000:6000)};button.addEventListener('click',()=>{if(timer){stop();return}phase=0;orb.classList.add('active');button.textContent='结束练习';cycle()})}
 $$('[data-water-tone]').forEach(b=>b.addEventListener('click',()=>{waterTint=b.dataset.waterTone;$$('[data-play-canvas]').forEach(x=>x.dataset.currentTone=waterTint);$$('[data-water-tone]').forEach(x=>{const active=x===b;x.classList.toggle('selected',active);x.setAttribute('aria-pressed',String(active))});$$('[data-play-canvas]').forEach(x=>x.style.setProperty('--water-preview',waterTint))}));
-let waterAudio=null,soundOn=false;
+let waterAudio=null,soundOn=false,waterAudioContext=null,waterMaster=null,waterNoise=null,dropTimer=0;
 const sound=$('[data-water-sound]');
 if(sound){
- waterAudio=new Audio('assets/audio/water-droplets.mp3');
- waterAudio.preload='none';waterAudio.loop=true;waterAudio.volume=.34;sound.disabled=true;sound.textContent='水滴与泉流 · 待接入';sound.title='真实山地溪流录音接入后启用';
- waterAudio.addEventListener('canplay',()=>{sound.disabled=false;sound.textContent='水滴与泉流 · OFF';sound.title='播放真实山地溪流录音';});
- waterAudio.addEventListener('error',()=>{sound.disabled=true;sound.textContent='水滴与泉流 · 待接入';sound.title='真实山地溪流录音尚未接入';});
- fetch('assets/media-manifest.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(manifest=>{
-  const asset=(manifest.media||[]).find(x=>x.id==='home-water-audio-001');
-  if(asset&&asset.status==='real')waterAudio.load();
- }).catch(()=>{});
-
+ sound.disabled=false;sound.textContent='水滴与泉流 · OFF';sound.title='开启由 NORVA LAB+ 实时生成的水滴与泉流声';
+ const makeWaterSound=()=>{
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC)throw new Error('Web Audio API unavailable');
+  if(!waterAudioContext){
+   waterAudioContext=new AC();
+   const ctx=waterAudioContext;
+   waterMaster=ctx.createGain();waterMaster.gain.value=.0001;waterMaster.connect(ctx.destination);
+   const n=ctx.createBuffer(1,ctx.sampleRate*3,ctx.sampleRate),d=n.getChannelData(0);
+   for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*.22;
+   waterNoise=ctx.createBufferSource();waterNoise.buffer=n;waterNoise.loop=true;
+   const low=ctx.createBiquadFilter();low.type='lowpass';low.frequency.value=520;low.Q.value=.35;
+   const ripple=ctx.createBiquadFilter();ripple.type='bandpass';ripple.frequency.value=920;ripple.Q.value=.55;
+   const bed=ctx.createGain();bed.gain.value=.16;
+   waterNoise.connect(low);low.connect(ripple);ripple.connect(bed);bed.connect(waterMaster);waterNoise.start();
+  }
+  const ctx=waterAudioContext;
+  const drop=()=>{
+   if(!soundOn||ctx.state!=='running')return;
+   const now=ctx.currentTime,f=950+Math.random()*1750;
+   const osc=ctx.createOscillator(),g=ctx.createGain(),filter=ctx.createBiquadFilter();
+   osc.type='sine';osc.frequency.setValueAtTime(f,now);osc.frequency.exponentialRampToValueAtTime(f*(.52+Math.random()*.18),now+.11+Math.random()*.1);
+   filter.type='lowpass';filter.frequency.value=2600+Math.random()*1800;
+   g.gain.setValueAtTime(.0001,now);g.gain.exponentialRampToValueAtTime(.035+Math.random()*.025,now+.008);g.gain.exponentialRampToValueAtTime(.0001,now+.18+Math.random()*.18);
+   osc.connect(filter);filter.connect(g);g.connect(waterMaster);osc.start(now);osc.stop(now+.42);
+   if(Math.random()>.72){const second=ctx.createOscillator(),sg=ctx.createGain();second.type='sine';second.frequency.value=f*1.48;sg.gain.setValueAtTime(.0001,now+.035);sg.gain.exponentialRampToValueAtTime(.018,now+.045);sg.gain.exponentialRampToValueAtTime(.0001,now+.22);second.connect(sg);sg.connect(waterMaster);second.start(now+.035);second.stop(now+.24);}
+   dropTimer=window.setTimeout(drop,90+Math.random()*360);
+  };
+  return {ctx,drop};
+ };
  sound.addEventListener('click',async()=>{
-  if(!soundOn){
-   try{await waterAudio.play();soundOn=true;sound.textContent='水滴与泉流 · ON';sound.setAttribute('aria-pressed','true');}
-   catch(err){sound.textContent='水滴与泉流 · OFF';sound.setAttribute('aria-pressed','false');}
-  }else{waterAudio.pause();soundOn=false;sound.textContent='水滴与泉流 · OFF';sound.setAttribute('aria-pressed','false');}
+  try{
+   if(!soundOn){
+    const system=makeWaterSound();await system.ctx.resume();soundOn=true;
+    waterMaster.gain.cancelScheduledValues(system.ctx.currentTime);waterMaster.gain.setTargetAtTime(.62,system.ctx.currentTime,.8);
+    system.drop();sound.textContent='水滴与泉流 · ON';sound.setAttribute('aria-pressed','true');
+   }else{
+    soundOn=false;clearTimeout(dropTimer);waterMaster.gain.setTargetAtTime(.0001,waterAudioContext.currentTime,.22);
+    sound.textContent='水滴与泉流 · OFF';sound.setAttribute('aria-pressed','false');
+   }
+  }catch(err){soundOn=false;sound.textContent='水声暂不可用';sound.setAttribute('aria-pressed','false');}
  });
 }
 const waterStudy=$('[data-play-canvas]');
