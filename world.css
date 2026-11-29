@@ -218,3 +218,9 @@ body.lightbox-open{overflow:hidden}
 .brand .brand-plus{display:inline;margin:0;color:var(--water);font-size:12px;letter-spacing:.12em}
 .brand .brand-cn{display:inline;margin:0 0 0 5px;font-size:9px;letter-spacing:.16em;color:var(--muted)}
 .one-entry{pointer-events:auto}
+
+.service-links{display:flex;flex-direction:column;gap:8px;margin-top:18px}
+.service-links .service-link{display:flex;align-items:center;gap:10px;margin:0;padding:8px 0;border-bottom:1px solid rgba(190,220,225,.07);color:var(--ink)}
+.mini-glyph{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;flex:0 0 22px;color:var(--water);font:13px var(--mono);opacity:.85}
+.service-links .service-link:nth-child(2) .mini-glyph{color:#d8bd82}
+.service-links .service-link:nth-child(3) .mini-glyph{color:#91b9e8}
