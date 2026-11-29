@@ -278,11 +278,13 @@
       "path": "assets/audio/water-droplets.mp3",
       "status": "pending",
       "media_type": "audio",
-      "source_title": "Water Drops Ambience",
-      "source_creator": "Alex_Jauk",
-      "source_url": "https://pixabay.com/sound-effects/nature-water-drops-ambience-190420/",
-      "license": "Pixabay Content License",
-      "replacement_note": "真实水滴环境声；音频文件尚待接入，接入后保持路径不变并更新 status 为 real。"
+      "source_title": "Mountain stream #1",
+      "source_creator": "Pierre SIBANARCO",
+      "source_url": "https://bigsoundbank.com/mountain-stream-1-s2754.html",
+      "license": "CC0 1.0 (public domain)",
+      "replacement_note": "已选定真实山地溪流录音；音频文件尚待接入。下载并加入仓库后，保持路径不变并更新 status 为 real。",
+      "duration": "05:22",
+      "recording": "Outdoor stereo field recording, mountain stream flowing down a wooded mountainside; recorded in the Hautes Pyrénées, 2022."
     }
   ],
   "data_files": [
