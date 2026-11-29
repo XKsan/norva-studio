@@ -233,3 +233,11 @@ body.lightbox-open{overflow:hidden}
 
 .home-screen .onething .meaning{display:none}
 .home-screen .home-subline{display:none}
+
+/* Mobile home keeps the original vertical document scroll */
+@media(max-width:760px){
+ .home-screen{height:auto;min-height:100svh;overflow:visible}
+ .home-entry{height:auto;min-height:100svh}
+ .home-water{height:calc(100svh + 170px);min-height:760px;overflow:visible}
+ .home-screen .onething .meaning{display:block}
+}
