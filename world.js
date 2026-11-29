@@ -11,7 +11,7 @@ if(pageName&&pageName!=='index.html'){
  $('[data-page-forward]',pageNav).addEventListener('click',()=>history.forward());
 }
 
-const FALLBACK=[{label:'关于',href:'about.html',id:'about'},{label:'开发与服务',href:'development-services.html',id:'development'},{label:'实验',href:'experiments.html',id:'experiments'},{label:'身语意场',href:'body-speech-mind.html',id:'body-mind'},{label:'联系',href:'contact.html',id:'contact'}];
+const FALLBACK=[{label:'关于',href:'about.html',id:'about'},{label:'服务',href:'development-services.html',id:'services'},{label:'实验',href:'experiments.html',id:'experiments'},{label:'现场',href:'body-speech-mind.html',id:'field'},{label:'联系',href:'contact.html',id:'contact'}];
 function navMount(items){
  $$('[data-site-nav]').forEach(el=>{const active=el.dataset.active||location.pathname.split('/').pop().replace('.html','');el.innerHTML=items.map(n=>'<a href="'+n.href+'"'+(active===n.id?' aria-current="page"':'')+'>'+n.label+'</a>').join('')});
  const map=$('[data-star-map]');if(!map)return;
@@ -22,6 +22,15 @@ function navMount(items){
 }
 fetch('assets/navigation.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>navMount(d.items||FALLBACK)).catch(()=>navMount(FALLBACK));
 const menu=$('.menu-button'),nav=$('.nav');if(menu&&nav)menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'关闭导航':'打开导航');nav.classList.toggle('open',open);menu.textContent=open?'CLOSE ×':'MENU ＋'});
+const labCanvas=$('[data-lab-field]');
+if(labCanvas){
+ const ctx=labCanvas.getContext('2d');let W=0,H=0,raf=0,points=[];
+ const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function fitLab(){const r=labCanvas.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.7);W=r.width;H=r.height;labCanvas.width=Math.max(1,W*d);labCanvas.height=Math.max(1,H*d);ctx.setTransform(d,0,0,d,0,0);const n=Math.min(170,Math.floor(W*H/4200));points=Array.from({length:n},(_,i)=>({x:Math.random()*W,y:Math.random()*H,ox:Math.random()*W,oy:Math.random()*H,phase:Math.random()*Math.PI*2,speed:.15+Math.random()*.45,size:.45+Math.random()*1.5}))}
+ function paintLab(t=0){ctx.clearRect(0,0,W,H);const cx=W*.5,cy=H*.5;for(let i=0;i<points.length;i++){const p=points[i],a=t*.00012*p.speed+p.phase,rx=Math.min(W,H)*(.12+.25*Math.sin(p.phase*.4)),ry=Math.min(W,H)*(.08+.18*Math.cos(p.phase*.7));const tx=cx+Math.cos(a+i*.017)*rx+p.ox*.12,ty=cy+Math.sin(a*1.17+i*.021)*ry+p.oy*.1;p.x+=(tx-p.x)*.012;p.y+=(ty-p.y)*.012;ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,Math.PI*2);ctx.fillStyle='rgba(159,222,210,'+(.2+.38*(.5+.5*Math.sin(a))+')';ctx.fill();if(i%5===0&&i+1<points.length){const q=points[i+1],dist=Math.hypot(p.x-q.x,p.y-q.y);if(dist<48){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle='rgba(145,185,232,'+(1-dist/48)*.14+')';ctx.lineWidth=.7;ctx.stroke()}}}if(!reducedMotion)raf=requestAnimationFrame(paintLab)}
+ fitLab();if(!reducedMotion)raf=requestAnimationFrame(paintLab);else paintLab(0);addEventListener('resize',()=>{cancelAnimationFrame(raf);fitLab();if(!reducedMotion)raf=requestAnimationFrame(paintLab);else paintLab(0)});
+ labCanvas.addEventListener('pointermove',e=>{const r=labCanvas.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;points.forEach(p=>{const d=Math.hypot(p.x-x,p.y-y);if(d<95){p.ox+=(p.x-x)*.015;p.oy+=(p.y-y)*.015}})});
+}
 const colors={COSMOS:'#bfe6e2',NATURE:'#8fd8cd',SCIENCE:'#a8d9df',HUMAN:'#c0d9d2',ART:'#b7cbdc',CULTURE:'#c4d8d4',TIME:'#9bc9c7',LIFE:'#a9d8c9',AI:'#9edbd5','TECH & AI':'#9edbd5'};
 let waterTint='#8fd8cd';
 const water=$('#waterCanvas');let ripples=[],wctx,ww=0,wh=0,waterRAF=0;
@@ -34,8 +43,19 @@ if(one){fetch('assets/onething/today.json',{cache:'no-store'}).then(r=>r.ok?r.js
 $$('[data-random-explore]').forEach(b=>b.addEventListener('click',()=>{const urls=['about.html','development-services.html','body-speech-mind.html','antmonologue.html','photography.html','documentary.html','archive.html','experiment-water.html','experiment-tide.html','experiment-sound.html','experiment-field.html'];location.href=urls[Math.floor(Math.random()*urls.length)]}));
 const breath=$('[data-breath]');if(breath){const orb=$('.breath-orb',breath),label=$('[data-breath-label]',breath),button=$('button',breath);let timer=null,phase=0;const stop=()=>{clearTimeout(timer);timer=null;orb.classList.remove('active');orb.textContent='4 / 6';label.textContent='准备好时，开始一次呼吸';button.textContent='开始一次呼吸'};const cycle=()=>{const inhale=phase%2===0;label.textContent=inhale?'吸气 · 4 秒':'呼气 · 6 秒';orb.textContent=inhale?'吸气':'呼气';phase++;timer=setTimeout(cycle,inhale?4000:6000)};button.addEventListener('click',()=>{if(timer){stop();return}phase=0;orb.classList.add('active');button.textContent='结束练习';cycle()})}
 $$('[data-water-tone]').forEach(b=>b.addEventListener('click',()=>{waterTint=b.dataset.waterTone;$$('[data-play-canvas]').forEach(x=>x.dataset.currentTone=waterTint);$$('[data-water-tone]').forEach(x=>{const active=x===b;x.classList.toggle('selected',active);x.setAttribute('aria-pressed',String(active))});$$('[data-play-canvas]').forEach(x=>x.style.setProperty('--water-preview',waterTint))}));
-let audio=null,noiseGain=null,noiseFilter=null,soundOn=false;
-const sound=$('[data-water-sound]');if(sound)sound.addEventListener('click',()=>{if(!audio){audio=new(window.AudioContext||window.webkitAudioContext)();const b=audio.createBuffer(1,audio.sampleRate*2,audio.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*.25;const src=audio.createBufferSource();src.buffer=b;src.loop=true;noiseFilter=audio.createBiquadFilter();noiseFilter.type='lowpass';noiseFilter.frequency.value=1200;noiseGain=audio.createGain();noiseGain.gain.value=0;src.connect(noiseFilter).connect(noiseGain).connect(audio.destination);src.start()}soundOn=!soundOn;if(soundOn){audio.resume();noiseGain.gain.setTargetAtTime(.2,audio.currentTime,.25)}else noiseGain.gain.setTargetAtTime(0,audio.currentTime,.5);sound.textContent='水声 · '+(soundOn?'ON':'OFF')});
+let waterAudio=null,soundOn=false;
+const sound=$('[data-water-sound]');
+if(sound){
+ waterAudio=new Audio('assets/audio/water-droplets.mp3');
+ waterAudio.preload='none';waterAudio.loop=true;waterAudio.volume=.34;
+ waterAudio.addEventListener('error',()=>{sound.dataset.audioUnavailable='true';sound.title='水滴与泉流音频素材尚未接入';});
+ sound.addEventListener('click',async()=>{
+  if(!soundOn){
+   try{await waterAudio.play();soundOn=true;sound.textContent='水滴与泉流 · ON';sound.setAttribute('aria-pressed','true');}
+   catch(err){sound.textContent='水滴与泉流 · OFF';sound.setAttribute('aria-pressed','false');}
+  }else{waterAudio.pause();soundOn=false;sound.textContent='水滴与泉流 · OFF';sound.setAttribute('aria-pressed','false');}
+ });
+}
 const waterStudy=$('[data-play-canvas]');
 if(waterStudy&&!waterStudy.closest('.home-water')){const c=waterStudy.getContext('2d');let W=0,H=0,marks=[],tone='#8fd8cd',raf=0;function fitStudy(){const r=waterStudy.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;waterStudy.width=W*d;waterStudy.height=H*d;c.setTransform(d,0,0,d,0,0)}function drawStudy(){c.clearRect(0,0,W,H);marks=marks.filter(m=>m.a>.012);for(const m of marks){m.r+=.7;m.a*=.986;for(let k=0;k<3;k++){c.beginPath();c.ellipse(m.x,m.y,m.r*(1.35+k*.22),m.r*(.48+k*.08),0,0,Math.PI*2);c.strokeStyle=tone;c.globalAlpha=m.a*(1-k*.22);c.lineWidth=1;c.stroke()}}c.globalAlpha=1;for(let i=0;i<8;i++){const y=H*(.18+i*.09);c.beginPath();for(let x=0;x<=W;x+=5){const yy=y+Math.sin(x*.012+i*.7+performance.now()*.0003)*3;x?c.lineTo(x,yy):c.moveTo(x,yy)}c.strokeStyle=tone;c.globalAlpha=.08;c.stroke()}c.globalAlpha=1;if(!reduced)raf=requestAnimationFrame(drawStudy)}fitStudy();addEventListener('resize',fitStudy);if(!reduced)drawStudy();else drawStudy();waterStudy.addEventListener('pointerdown',e=>{const r=waterStudy.getBoundingClientRect();marks.push({x:e.clientX-r.left,y:e.clientY-r.top,r:1,a:.65})});waterStudy.addEventListener('pointermove',e=>{if(e.buttons!==1)return;const r=waterStudy.getBoundingClientRect();marks.push({x:e.clientX-r.left,y:e.clientY-r.top,r:1,a:.32})});$$('[data-water-tone]').forEach(b=>b.addEventListener('click',()=>{tone=b.dataset.waterTone;waterStudy.dataset.currentTone=tone;waterStudy.style.setProperty('--water-preview',tone)}));}
 const tide=$('[data-tide-canvas]');
