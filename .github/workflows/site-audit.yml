@@ -106,10 +106,8 @@ jobs:
                   await page.waitForTimeout(100);
                   const rippleState=await page.evaluate(()=>({count:Number(document.querySelector('#waterCanvas')?.dataset.rippleCount||0),keywordVisible:!!document.querySelector('[data-onething-keyword]:not([hidden])')}));
                   if(rippleState.count<1||rippleState.keywordVisible) item.pageErrors.push('Homepage water ripple should render without a floating truncated keyword: '+JSON.stringify(rippleState));
-                  await page.locator('[data-water-sound]').click();
-                  const soundOn=await page.locator('[data-water-sound]').innerText();
-                  await page.locator('[data-water-sound]').click();
-                  if(soundOn!=='水滴与泉流 · ON') item.pageErrors.push('Homepage water sound switch failed or local sound asset is missing: '+soundOn);
+                  const soundState=await page.locator('[data-water-sound]').evaluate(el=>({text:el.innerText,disabled:el.disabled,title:el.title}));
+                  if(!soundState.disabled||!soundState.text.includes('待接入')) item.pageErrors.push('Homepage water sound must remain safely disabled until its licensed recording is installed: '+JSON.stringify(soundState));
                   if(homeState.topMenu) item.pageErrors.push('Homepage must not display a top menu');
                   if(homeState.externalFonts.length) item.pageErrors.push('External font requests detected: '+JSON.stringify(homeState.externalFonts));
                 }
