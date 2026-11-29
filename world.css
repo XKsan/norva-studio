@@ -243,3 +243,6 @@ body.lightbox-open{overflow:hidden}
 }
 
 @media(max-width:760px){.home-screen .onething .meaning[data-one-meaning-en]{display:none}}
+
+.home-screen .onething .reveal[data-one-reveal-en],
+.home-screen .onething .meaning{display:none}
