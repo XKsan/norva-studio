@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261129-SCIENCE",
-  "category": "SCIENCE",
-  "title_en": "The Sun's True Color",
-  "title_zh": "太阳的真实色彩",
-  "reveal_en": "Our Sun, often depicted as yellow, actually emits its peak radiation in the green part of the electromagnetic spectrum. Our atmosphere scatters blue light more efficiently, making the sun appear more yellow or white to us on Earth.",
-  "reveal_zh": "太阳常被画成黄色，但它发出的辐射峰值其实在电磁波谱的绿色部分。地球大气层更有效散射蓝光，使我们看到太阳呈黄色或白色。",
-  "meaning_en": "Our everyday perceptions are often shaped by unseen filters and physical interactions, challenging simple observations.",
-  "meaning_zh": "我们日常的感官体验常受无形过滤器和物理交互影响，这挑战了我们简单的观察。",
+  "id": "OT-20261130-COSMOS",
+  "category": "COSMOS",
+  "title_en": "Venus: Backward and Slow",
+  "title_zh": "金星：逆行与慢舞",
+  "reveal_en": "Unlike most planets, Venus spins clockwise, opposite to its orbital direction around the Sun. Its day is also longer than its year, meaning it completes an orbit before it finishes one full rotation on its axis.",
+  "reveal_zh": "与大多数行星不同，金星顺时针自转，方向与其绕太阳公转相反。它的一天比一年还要长，即公转一周所需时间短于自转一周。",
+  "meaning_en": "This unique cosmic dance challenges our assumptions about planetary motion and the uniformity of celestial mechanics.",
+  "meaning_zh": "这种独特的宇宙舞步挑战了我们对行星运动及天体力学一致性的固有认知。",
   "visual": {
     "theme": "cosmos",
-    "color": "#A2D4AB",
-    "motion": "Gently pulsating light, radiating subtle green and white hues."
+    "color": "#D36C2F",
+    "motion": "Slow, counter-clockwise rotation of a hazy planet."
   },
-  "generated_at": "2026-11-29T06:19:57.473884+00:00"
+  "generated_at": "2026-11-30T07:00:01.447127+00:00"
 }
