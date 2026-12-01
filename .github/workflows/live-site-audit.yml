@@ -266,8 +266,7 @@ jobs:
             '```',
             '',
             'Full route-by-route results and screenshots are attached as workflow artifacts.'
-          ].join('
-'));
+          ].join('\\n'));
           console.log(JSON.stringify({deployment:report.deployment,summary:report.summary},null,2));
           const s=report.summary;
           if(!report.deployment.status||report.deployment.status>=400||s.badHttp.length||s.pageErrors||s.consoleErrors||s.failedRequests||s.brokenLinks||s.horizontalOverflow.length||s.imageFailures||s.mobileMenuFailures.length||s.externalFontRequests||s.contentPolicyErrors||!s.homeFitsSingleViewport||!s.homepageHasOneH1||!s.sitemapMatchesRoutes)process.exitCode=1;
