@@ -2,8 +2,7 @@
   "status": "mixed_real_and_temporary_assets",
   "replacement_rule": "Homepage water ambience is synthesized in real time by world.js with the Web Audio API. No external audio asset is pending.",
   "video_policy": {
-    "principle": "Small original IP videos and short documentary previews are stored in this GitHub repository; full-length documentary masters may be hosted externally when appropriate.",
-    "github": "Store all three small 9:16 original IP videos and lightweight documentary preview clips directly in the repository. Do not store large full-length masters.",
+    "principle": "Small original IP videos and lightweight documentary previews are served directly within the NORVA website; full-length documentary masters may use an appropriate external player when needed.",
     "original_ip": {
       "page": "antmonologue.html",
       "files": [
