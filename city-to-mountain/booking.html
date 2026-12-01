@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>
+预约城市归山
+</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<a href="index.html">
+HIMALAYA CORE
+</a>
+
+<a href="cn.html">返回</a>
+<a href="en-booking.html">EN</a>
+
+</nav>
+
+
+
+<main class="page booking">
+
+
+<section>
+
+<div class="small">
+BOOKING
+</div>
+
+<h2>
+预约城市归山
+</h2>
+
+<p>
+周一至周五私人体验 ¥699 起 · 1–4 人<br>
+周六公共场 ¥399 / 人 · 8–10 人
+</p>
+
+
+<form
+action="https://formspree.io/f/xaenvjqk"
+method="POST"
+>
+
+
+<input
+type="hidden"
+name="_next"
+value="success.html"
+>
+
+
+<label>
+姓名
+</label>
+
+<input
+type="text"
+name="name"
+required
+>
+
+
+<label>
+手机号
+</label>
+
+<input
+type="tel"
+name="phone"
+required
+>
+
+
+<label>
+邮箱（可选）
+</label>
+
+<input
+type="email"
+name="email"
+>
+
+
+<label>
+体验线路
+</label>
+
+<select name="route" required>
+
+<option value="LAND 地">
+LAND 地
+</option>
+
+<option value="WATER 水">
+WATER 水
+</option>
+
+<option value="WIND 风">
+WIND 风
+</option>
+
+<option value="FIRE 火">
+FIRE 火
+</option>
+
+<option value="SPACE 空">
+SPACE 空
+</option>
+
+</select>
+
+
+<label>
+预约日期
+</label>
+
+<input
+type="date"
+name="date"
+required
+>
+
+
+<label>
+备注
+</label>
+
+<textarea
+name="message"
+placeholder="其他需求或想了解的内容">
+</textarea>
+
+
+<button type="submit">
+提交预约
+</button>
+
+
+</form>
+
+</section>
+
+
+
+<section class="contact">
+
+<h3>
+微信联系
+</h3>
+
+<img
+src="assets/wechat-qrcode.jpg"
+class="wechat"
+alt="微信二维码"
+>
+
+<p>
+提交后，我们会通过微信或电话与你确认体验时间。
+</p>
+
+</section>
+
+
+</main>
+
+<script src="form-redirect.js"></script>
+</body>
+</html>

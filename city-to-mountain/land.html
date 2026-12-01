@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-route="land">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>地 LAND · 身体回来｜城市归山</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html">HIMALAYA CORE</a>
+  <a href="index.html">返回首页</a>
+<a href="land-en.html">EN</a>
+</nav>
+<main class="page booking">
+  <section class="hero">
+    <div class="small" id="route-date-kicker">NEXT RETURN</div>
+    <h2>地 LAND<br>身体回来</h2>
+    <p class="lead">城市归山 · 上海</p>
+    <p>放慢脚步，留意身体与城市空间的接触。通过行走、停留和观察，重新感受脚下的地面、周围的建筑，以及自己此刻所在的位置。</p>
+    <p>线路方向：龙华 × 历史街区 × 徐汇滨江。</p>
+    <p>日期：<span id="event-date">请以首页当日信息为准</span></p>
+    <p>时间：<span id="event-time">请以首页当日信息为准</span></p>
+    <p>形式：一对一或私人小团体验（1–4人）。私人体验 ¥699 起，具体费用与安排在联系确认时说明。</p>
+    <p>此场当前接受私人体验意向；每周六另设公开小组活动。</p>
+    <p>提交此表代表参与意向，不等于预约已最终确认。具体集合地点将在联系确认后告知。</p>
+  </section>
+  <section>
+    <div class="small">REGISTER YOUR INTEREST</div>
+    <h3>登记参与意向</h3>
+    <form action="https://formspree.io/f/xaenvjqk" method="POST">
+      <input type="hidden" name="_next" value="success.html">
+      <input type="hidden" name="event" value="城市归山 · 上海｜LAND 地｜">
+      <input type="hidden" name="route" value="LAND 地">
+      <input type="hidden" name="date" value="">
+      <label>姓名</label>
+      <input type="text" name="name" autocomplete="name" required>
+      <label>手机号或微信号</label>
+      <input type="text" name="contact" autocomplete="tel" required>
+      <label>邮箱（可选）</label>
+      <input type="email" name="email" autocomplete="email">
+      <label>参加人数</label>
+      <select name="party_size" required><option value="1人">1人</option><option value="2人">2人</option><option value="3人">3人</option><option value="4人及以上">4人及以上</option></select>
+      <label>想告诉我们的事（可选）</label>
+      <textarea name="message" placeholder="例如：希望了解集合时间、费用或线路安排"></textarea>
+      <button type="submit">提交参与意向</button>
+    </form>
+  </section>
+  <section class="contact">
+    <h3>微信联系</h3>
+    <img src="assets/wechat-qrcode.jpg" class="wechat" alt="微信二维码">
+    <p>提交后，我们会通过你留下的联系方式与你联系，确认时间、集合地点及费用等具体安排。</p>
+  </section>
+</main>
+<script src="route-page.js"></script>
+<script src="form-redirect.js"></script>
+</body>
+</html>
