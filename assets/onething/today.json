@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261130-COSMOS",
-  "category": "COSMOS",
-  "title_en": "Venus: Backward and Slow",
-  "title_zh": "金星：逆行与慢舞",
-  "reveal_en": "Unlike most planets, Venus spins clockwise, opposite to its orbital direction around the Sun. Its day is also longer than its year, meaning it completes an orbit before it finishes one full rotation on its axis.",
-  "reveal_zh": "与大多数行星不同，金星顺时针自转，方向与其绕太阳公转相反。它的一天比一年还要长，即公转一周所需时间短于自转一周。",
-  "meaning_en": "This unique cosmic dance challenges our assumptions about planetary motion and the uniformity of celestial mechanics.",
-  "meaning_zh": "这种独特的宇宙舞步挑战了我们对行星运动及天体力学一致性的固有认知。",
+  "id": "OT-20261201-HUMAN",
+  "category": "HUMAN",
+  "title_en": "Why Only Humans Blush?",
+  "title_zh": "为何只有人类会脸红？",
+  "reveal_en": "Blushing is a unique human trait, an involuntary reddening of the face triggered by social emotions like embarrassment or shame. No other species exhibits this distinct physiological response.",
+  "reveal_zh": "脸红是人类独有的特质，由尴尬或羞耻等社交情绪触发的非自愿性面部泛红。没有其他物种表现出这种独特的生理反应。",
+  "meaning_en": "This peculiar vulnerability highlights the profound social and self-conscious nature unique to human experience.",
+  "meaning_zh": "这种独特的脆弱性突显了人类经验中深刻的社交与自我意识本质。",
   "visual": {
-    "theme": "cosmos",
-    "color": "#D36C2F",
-    "motion": "Slow, counter-clockwise rotation of a hazy planet."
+    "theme": "human",
+    "color": "#FFCCCB",
+    "motion": "Gentle flush spreading across a face."
   },
-  "generated_at": "2026-11-30T07:00:01.447127+00:00"
+  "generated_at": "2026-12-01T14:59:14.940301+00:00"
 }
