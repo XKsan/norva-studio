@@ -8,11 +8,17 @@ on:
 
 permissions:
   contents: write
+  actions: write
+
+concurrency:
+  group: one-thing-daily
+  cancel-in-progress: false
 
 jobs:
   generate:
 
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
 
@@ -32,12 +38,37 @@ jobs:
       env:
         GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       run: |
-        python engine/generate.py
+        for attempt in 1 2 3; do
+          if python engine/generate.py; then
+            exit 0
+          fi
+          if [ "$attempt" -eq 3 ]; then
+            echo "ONE THING generation failed after 3 attempts."
+            exit 1
+          fi
+          echo "Generation attempt $attempt failed; retrying..."
+          sleep $((attempt * 20))
+        done
 
     - name: Commit update
+      id: commit
       run: |
         git config user.name github-actions
         git config user.email actions@github.com
         git add assets/onething/today.json
-        git commit -m "daily one thing" || exit 0
+
+        if git diff --cached --quiet; then
+          echo "No change in today.json; deployment is not needed."
+          echo "changed=false" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+
+        git commit -m "daily one thing"
         git push
+        echo "changed=true" >> "$GITHUB_OUTPUT"
+
+    - name: Trigger website deployment
+      if: success() && steps.commit.outputs.changed == 'true'
+      run: gh workflow run pages.yml --ref main
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
