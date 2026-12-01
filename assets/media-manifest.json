@@ -156,60 +156,6 @@
   },
   "media": [
     {
-      "id": "media-001",
-      "path": "assets/images/works/photography/01-cover.svg",
-      "status": "temporary",
-      "replacement_note": "临时视觉占位；网站完成验收后替换为 NORVA 原始素材，保持路径与文件名不变。"
-    },
-    {
-      "id": "media-002",
-      "path": "assets/images/works/photography/01-01.svg",
-      "status": "temporary",
-      "replacement_note": "临时视觉占位；网站完成验收后替换为 NORVA 原始素材，保持路径与文件名不变。"
-    },
-    {
-      "id": "media-003",
-      "path": "assets/images/works/photography/01-02.svg",
-      "status": "temporary",
-      "replacement_note": "临时视觉占位；网站完成验收后替换为 NORVA 原始素材，保持路径与文件名不变。"
-    },
-    {
-      "id": "media-004",
-      "path": "assets/images/works/photography/01-03.svg",
-      "status": "temporary",
-      "replacement_note": "临时视觉占位；网站完成验收后替换为 NORVA 原始素材，保持路径与文件名不变。"
-    },
-    {
-      "id": "media-005",
-      "path": "assets/images/works/photography/02-cover.svg",
-      "status": "temporary",
-      "replacement_note": "临时视觉占位；网站完成验收后替换为 NORVA 原始素材，保持路径与文件名不变。"
-    },
-    {
-      "id": "media-006",
-      "path": "assets/images/works/documentary/01-cover.svg",
-      "status": "temporary",
-      "replacement_note": "临时视觉占位；网站完成验收后替换为 NORVA 原始素材，保持路径与文件名不变。"
-    },
-    {
-      "id": "media-011",
-      "path": "assets/images/field/himalayan-notes/cover.svg",
-      "status": "temporary",
-      "replacement_note": "临时视觉占位；网站完成验收后替换为 NORVA 原始素材，保持路径与文件名不变。"
-    },
-    {
-      "id": "media-012",
-      "path": "assets/images/field/people-encounters/cover.svg",
-      "status": "temporary",
-      "replacement_note": "临时视觉占位；网站完成验收后替换为 NORVA 原始素材，保持路径与文件名不变。"
-    },
-    {
-      "id": "media-013",
-      "path": "assets/images/field/places-moments/cover.svg",
-      "status": "temporary",
-      "replacement_note": "临时视觉占位；网站完成验收后替换为 NORVA 原始素材，保持路径与文件名不变。"
-    },
-    {
       "id": "ip-video-001",
       "path": "assets/videos/original-ip/001.mp4",
       "status": "real",
@@ -271,6 +217,125 @@
       "status": "real",
       "media_type": "image",
       "replacement_note": "粒子场实验卡片视觉。"
+    },
+    {
+      "id": "photo-cover",
+      "path": "assets/images/works/photography/01-cover.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "摄影记录主视觉；当前使用已提供的真实素材。"
+    },
+    {
+      "id": "photo-001",
+      "path": "assets/images/works/photography/01-01.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "摄影记录：山地与湖泊；当前使用已提供的真实素材。"
+    },
+    {
+      "id": "photo-002",
+      "path": "assets/images/works/photography/01-02.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "摄影记录：光线与地貌；当前使用已提供的真实素材。"
+    },
+    {
+      "id": "photo-003",
+      "path": "assets/images/works/photography/01-03.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "摄影记录：行走片段；当前使用已提供的真实素材。"
+    },
+    {
+      "id": "photo-004",
+      "path": "assets/images/works/photography/02-cover.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "摄影记录：远方；当前使用已提供的真实素材。"
+    },
+    {
+      "id": "documentary-cover",
+      "path": "assets/images/works/documentary/01-cover.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "纪录影像栏目封面；当前使用已提供的真实素材。"
+    },
+    {
+      "id": "field-mountain",
+      "path": "assets/images/field/himalayan-notes/cover.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "行走档案：山地；当前使用已提供的真实素材。"
+    },
+    {
+      "id": "field-people",
+      "path": "assets/images/field/people-encounters/cover.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "行走档案：人物；当前使用已提供的真实素材。"
+    },
+    {
+      "id": "field-city",
+      "path": "assets/images/field/places-moments/cover.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "行走档案：城市；当前使用已提供的真实素材。"
+    },
+    {
+      "id": "service-one-thing",
+      "path": "assets/images/services/one-thing-visual.svg",
+      "status": "temporary",
+      "media_type": "image",
+      "replacement_note": "ONE THING 概念视觉；临时生成视觉，后续可替换为真实产品界面或制作现场素材，保持路径不变。"
+    },
+    {
+      "id": "service-hmc",
+      "path": "assets/images/services/hmc-mind-visual.svg",
+      "status": "temporary",
+      "media_type": "image",
+      "replacement_note": "HMC 心智观测概念视觉，不代表真实平台截图；临时生成视觉，后续可替换为真实产品界面或制作现场素材，保持路径不变。"
+    },
+    {
+      "id": "service-document",
+      "path": "assets/images/services/document-visual.svg",
+      "status": "temporary",
+      "media_type": "image",
+      "replacement_note": "文档整理工具概念视觉；临时生成视觉，后续可替换为真实产品界面或制作现场素材，保持路径不变。"
+    },
+    {
+      "id": "service-video",
+      "path": "assets/images/services/video-workflow-visual.svg",
+      "status": "temporary",
+      "media_type": "image",
+      "replacement_note": "影像工作流概念视觉；临时生成视觉，后续可替换为真实产品界面或制作现场素材，保持路径不变。"
+    },
+    {
+      "id": "service-content",
+      "path": "assets/images/services/content-engine-visual.svg",
+      "status": "temporary",
+      "media_type": "image",
+      "replacement_note": "内容引擎概念视觉；临时生成视觉，后续可替换为真实产品界面或制作现场素材，保持路径不变。"
+    },
+    {
+      "id": "service-film",
+      "path": "assets/images/services/service-film-visual.svg",
+      "status": "temporary",
+      "media_type": "image",
+      "replacement_note": "影像制作服务概念视觉；临时生成视觉，后续可替换为真实产品界面或制作现场素材，保持路径不变。"
+    },
+    {
+      "id": "service-audio",
+      "path": "assets/images/services/service-audio-visual.svg",
+      "status": "temporary",
+      "media_type": "image",
+      "replacement_note": "声音与语言服务概念视觉；临时生成视觉，后续可替换为真实产品界面或制作现场素材，保持路径不变。"
+    },
+    {
+      "id": "service-knowledge",
+      "path": "assets/images/services/service-knowledge-visual.svg",
+      "status": "temporary",
+      "media_type": "image",
+      "replacement_note": "文档与知识表达服务概念视觉；临时生成视觉，后续可替换为真实产品界面或制作现场素材，保持路径不变。"
     }
   ],
   "data_files": [
