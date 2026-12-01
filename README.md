@@ -1,27 +1,58 @@
-# NORVA STUDIO
+# NORVA LAB+ 网站
 
-NORVA STUDIO 诺维数字创意工作室。网站以独立首页与五个主空间构成：关于、开发与服务、实验、身语意场、联系。
+NORVA LAB+ 是一个持续生长的数字创意实验场。网站采用独立首页与独立内容页面结构，中文优先，视觉方向为深水、留白、艺术与现代技术结合。
 
-## 信息结构
-- 首页：交互水面、星图入口与 ONETHING。
-- 关于：品牌原则与工作方式。
-- 开发与服务：系统产品、数字工具与七项专业服务的入口。
-- 实验：四个独立交互实验。
-- 身语意场：原创 IP、摄影记录、纪录影像、行走档案。
+## 网站结构
+
+- 首页：交互水面、五个空间入口与 ONE THING 每日内容。
+- 关于：NORVA 的定位、原则与工作方式。
+- 服务：系统产品与数字工具、创意制作与专业服务。
+- 实验：水的记忆、生成式潮汐、声音地形、粒子场，均为独立交互页面。
+- 现场：原创 IP、摄影记录、纪录影像、行走档案。
 - 联系：项目合作与联系信息。
 
-## 内容数据与素材
-- 首页 ONETHING：assets/onething/today.json。
-- 每日生成：engine/generate.py + .github/workflows/daily.yml；AI 分类键为 AI，主题键为 ai。
-- 主导航：assets/navigation.json；首页星图与内页导航共用。
-- 媒体数据：assets/data/；统一素材清单：assets/media-manifest.json。
-- 三集 9:16 原创 IP 短片存放于 assets/videos/original-ip/。
-- 纪录影像轻量预告存放于 assets/videos/documentary-previews/；完整影片可在详情页接入公开播放器或外部观看地址。
-- 当前视频文件尚未收到，所有对应条目保持 pending；不得伪造播放文件或社交账号链接。
+主导航固定为：关于 / 服务 / 实验 / 现场 / 联系。首页不显示顶部导航。
 
-## 开发与发布
-- 所有整改先在独立分支完成；main 保持不变，直到用户验收。
-- 本地预览审计：.github/workflows/site-audit.yml。
-- 首页移动端审计：.github/workflows/mobile-home-preview.yml。
-- 生产环境审计：.github/workflows/live-site-audit.yml。
-- 正式部署仅由 .github/workflows/pages.yml 执行。
+## 产品与服务
+
+系统产品页面：
+- ONE THING：每日一件值得重新观看的事。
+- HMC 心智观测：独立邀请制平台，入口为 https://himalayacore.top。
+- 文档整理工具：将复杂文档解析、整理为结构化 Markdown。
+- Video Engine：本地视频制作工作流。
+- 内容引擎：主题研究、知识组织与内容生产流程。
+
+专业服务分为影像制作、声音与语言、文档与知识表达三个主题，具体服务使用独立详情页。
+
+## 内容数据与素材
+
+- ONE THING 数据：`assets/onething/today.json`。
+- 每日生成程序：`engine/generate.py`。
+- 每日任务：`.github/workflows/daily.yml`，每日 00:17 UTC（北京时间 08:17）运行，遇到暂时性错误最多重试三次。
+- 主导航数据：`assets/navigation.json`。
+- 现场内容数据：`assets/data/`。
+- 媒体清单：`assets/media-manifest.json`，记录素材状态、路径与替换规则。
+- 三支原创 IP 竖屏短片已接入：`assets/videos/original-ip/001.mp4` 至 `003.mp4`。
+- 纪录影像页面使用轻量预览素材；完整影片按项目授权与播放条件接入。
+- 首页水声由 `world.js` 使用 Web Audio API 实时合成，不依赖外部音频文件。
+- 当前媒体清单中 9 项为真实素材、9 项为临时视觉；临时素材在正式替换时保持原路径和文件名不变。
+- 临时生成图或概念图不得被描述为真实客户案例、真实拍摄记录或真实产品界面。
+
+## 域名与部署准备
+
+当前生产站点仍使用临时托管地址。正式域名确定后，需要统一更新：
+1. 全部页面的 canonical URL。
+2. `sitemap.xml` 与 `robots.txt`。
+3. 域名 DNS、HTTPS 与托管平台自定义域名设置。
+4. 城市归山目前仍链接到独立项目站，需在正式域名切换前确定站内整合或正式项目域名方案。
+5. 检查所有外部链接、资源路径、重定向与旧地址索引。
+
+页面资源和站内链接优先使用相对路径，避免域名切换时逐页修改资源地址。
+
+## 开发与发布规范
+
+- 所有整改先在独立分支和 PR 中完成；未经验收不直接修改 `main`。
+- 本地页面与功能审计：`.github/workflows/site-audit.yml`。
+- 首页移动端审计：`.github/workflows/mobile-home-preview.yml`。
+- 生产环境浏览器审计：`.github/workflows/live-site-audit.yml`。
+- 正式部署只使用现有 `.github/workflows/pages.yml`，不创建重复部署流程。
