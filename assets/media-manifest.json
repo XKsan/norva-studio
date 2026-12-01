@@ -151,9 +151,9 @@
     }
   ],
   "site_integration_status": {
-    "branch": "redesign/norva-labplus-20261129",
-    "status": "redesign_in_progress",
-    "note": "Temporary and generated visual assets remain explicitly tracked for later replacement. Homepage water sound is generated in real time; no external audio file is required."
+    "branch": "main",
+    "status": "production_baseline",
+    "note": "Production baseline deployed. Temporary visual assets remain explicitly tracked for later replacement. Homepage water sound is generated in real time; no external audio file is required."
   },
   "media": [
     {
