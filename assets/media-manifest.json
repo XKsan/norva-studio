@@ -285,6 +285,62 @@
       "replacement_note": "已选定真实山地溪流录音；音频文件尚待接入。下载并加入仓库后，保持路径不变并更新 status 为 real。",
       "duration": "05:22",
       "recording": "Outdoor stereo field recording, mountain stream flowing down a wooded mountainside; recorded in the Hautes Pyrénées, 2022."
+    },
+    {
+      "id": "service-one-thing",
+      "path": "assets/images/services/01-one-thing-visual.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "ONE THING 产品视觉；用户提供的正式素材。"
+    },
+    {
+      "id": "service-hmc",
+      "path": "assets/images/services/02-hmc-mind-visual.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "HMC 心智观测产品视觉；用户提供的正式素材。"
+    },
+    {
+      "id": "service-document",
+      "path": "assets/images/services/03-document-visual.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "文档整理工具视觉；用户提供的正式素材。"
+    },
+    {
+      "id": "service-video",
+      "path": "assets/images/services/04-video-workflow-visual.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "影像工作流工具视觉；用户提供的正式素材。"
+    },
+    {
+      "id": "service-content",
+      "path": "assets/images/services/05-content-engine-visual.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "内容引擎视觉；用户提供的正式素材。"
+    },
+    {
+      "id": "service-film",
+      "path": "assets/images/services/06-service-film-visual.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "影像制作服务视觉；用户提供的正式素材。"
+    },
+    {
+      "id": "service-audio",
+      "path": "assets/images/services/07-service-audio-visual.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "声音与语言服务视觉；用户提供的正式素材。"
+    },
+    {
+      "id": "service-knowledge",
+      "path": "assets/images/services/08-service-knowledge-visual.webp",
+      "status": "real",
+      "media_type": "image",
+      "replacement_note": "文档与知识表达服务视觉；用户提供的正式素材。"
     }
   ],
   "data_files": [
