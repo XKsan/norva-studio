@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261201-HUMAN",
-  "category": "HUMAN",
-  "title_en": "Why Only Humans Blush?",
-  "title_zh": "为何只有人类会脸红？",
-  "reveal_en": "Blushing is a unique human trait, an involuntary reddening of the face triggered by social emotions like embarrassment or shame. No other species exhibits this distinct physiological response.",
-  "reveal_zh": "脸红是人类独有的特质，由尴尬或羞耻等社交情绪触发的非自愿性面部泛红。没有其他物种表现出这种独特的生理反应。",
-  "meaning_en": "This peculiar vulnerability highlights the profound social and self-conscious nature unique to human experience.",
-  "meaning_zh": "这种独特的脆弱性突显了人类经验中深刻的社交与自我意识本质。",
+  "id": "OT-20261202-NATURE",
+  "category": "NATURE",
+  "title_en": "Trees Talk Underground",
+  "title_zh": "地下树木对话",
+  "reveal_en": "Trees in a forest are connected by an underground fungal network that allows them to share nutrients and send warning signals about pests.",
+  "reveal_zh": "森林中的树木通过地下的真菌网络相连，这使它们能够分享养分并发送关于害虫的警告信号。",
+  "meaning_en": "A forest is not merely a collection of individual trees, but a single, cooperative superorganism.",
+  "meaning_zh": "森林不仅仅是独立树木的集合，而是一个单一的、合作的超级生物体。",
   "visual": {
-    "theme": "human",
-    "color": "#FFCCCB",
-    "motion": "Gentle flush spreading across a face."
+    "theme": "nature",
+    "color": "#2c5e3b",
+    "motion": "slow pulsing network lines"
   },
-  "generated_at": "2026-12-01T14:59:14.940301+00:00"
+  "generated_at": "2026-12-02T17:10:29.449289+00:00"
 }
