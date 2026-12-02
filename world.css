@@ -308,3 +308,15 @@ body.lightbox-open{overflow:hidden}
  .product-card-copy p,.service-feature-copy>p{min-height:0}
  .product-card-copy .link-arrow{margin-top:8px}
 }
+
+
+/* Service page: concrete deliverables and project inquiry */
+.service-result{margin:13px 0 0!important;padding-top:11px;border-top:1px solid var(--line);font-size:10px!important;line-height:1.8!important;color:#9bafb3!important}
+.service-result span{color:var(--water);letter-spacing:.08em;margin-right:7px}
+.service-inquiry{display:flex;justify-content:space-between;align-items:end;gap:40px}
+.service-inquiry-copy{max-width:620px}
+.service-inquiry-copy>small{font:9px var(--mono);letter-spacing:.18em;color:var(--water)}
+.service-inquiry-copy h2{margin:14px 0 10px}
+.service-inquiry-copy p{font-size:12px;line-height:2.1;color:var(--muted);max-width:560px;margin:0}
+.service-inquiry>.link-arrow{flex:0 0 auto;margin:0 0 4px}
+@media(max-width:760px){.service-inquiry{display:block}.service-inquiry>.link-arrow{margin-top:24px}.service-result{font-size:11px!important}}
