@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261205-COSMOS",
-  "category": "COSMOS",
-  "title_en": "The Echo of Big Bang",
-  "title_zh": "宇宙大爆炸的回响",
-  "reveal_en": "A fraction of the static noise on an untuned analog television is actually ancient electromagnetic radiation left over from the Big Bang.",
-  "reveal_zh": "未调台的模拟电视机上的部分静电噪声，实际上是宇宙大爆炸遗留下来的远古电磁辐射。",
-  "meaning_en": "It connects our mundane daily technology directly to the explosive birth of the entire universe.",
-  "meaning_zh": "它将我们日常平凡的科技与整个宇宙的爆炸性诞生直接连接在了一起。",
+  "id": "OT-20261206-SCIENCE",
+  "category": "SCIENCE",
+  "title_en": "Water Can Boil and Freeze Simultaneously",
+  "title_zh": "水可以同时沸腾和结冰",
+  "reveal_en": "At the triple point, a specific precise combination of pressure and temperature allows water to exist as a solid, liquid, and gas all at the exact same moment.",
+  "reveal_zh": "在三相点时，通过精确控制特定的压力与温度，水可以同时以固体、液体和气体的形态共存。",
+  "meaning_en": "It challenges our everyday intuition of physical states, proving that boundaries between phases are dictated entirely by environmental conditions.",
+  "meaning_zh": "它挑战了我们对物质形态的日常直觉，证明了相态之间的界限完全由环境条件决定。",
   "visual": {
-    "theme": "cosmos",
-    "color": "#1A1C29",
-    "motion": "subtle static noise shifting across a deep field"
+    "theme": "science",
+    "color": "#00d2ff",
+    "motion": "Subtle bubbling transforming slowly into delicate frost crystals."
   },
-  "generated_at": "2026-12-05T10:02:22.873706+00:00"
+  "generated_at": "2026-12-06T05:30:10.762306+00:00"
 }
