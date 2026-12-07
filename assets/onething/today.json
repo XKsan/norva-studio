@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261206-SCIENCE",
-  "category": "SCIENCE",
-  "title_en": "Water Can Boil and Freeze Simultaneously",
-  "title_zh": "水可以同时沸腾和结冰",
-  "reveal_en": "At the triple point, a specific precise combination of pressure and temperature allows water to exist as a solid, liquid, and gas all at the exact same moment.",
-  "reveal_zh": "在三相点时，通过精确控制特定的压力与温度，水可以同时以固体、液体和气体的形态共存。",
-  "meaning_en": "It challenges our everyday intuition of physical states, proving that boundaries between phases are dictated entirely by environmental conditions.",
-  "meaning_zh": "它挑战了我们对物质形态的日常直觉，证明了相态之间的界限完全由环境条件决定。",
+  "id": "OT-20261207-AI",
+  "category": "AI",
+  "title_en": "AI Hallucinations Reveal Hidden Geometry",
+  "title_zh": "人工智能幻觉揭示隐藏几何学",
+  "reveal_en": "When large language models hallucinate, their internal activation states trace paths through a high-dimensional space that mirror the abstract topology of human semantic concepts rather than random noise.",
+  "reveal_zh": "当大语言模型产生幻觉时，其内部激活状态在高维空间中勾勒出的路径，映射出人类语义概念的抽象拓扑结构，而非随机噪声。",
+  "meaning_en": "This shifts our view of artificial errors from mere system bugs to structural echoes of how thought itself is geometrically organized.",
+  "meaning_zh": "这改变了我们将人工智能错误视作单纯系统漏洞的看法，转而认识到它是思维本身几何组织形式的结构性回响。",
   "visual": {
-    "theme": "science",
-    "color": "#00d2ff",
-    "motion": "Subtle bubbling transforming slowly into delicate frost crystals."
+    "theme": "ai",
+    "color": "#4A0E4E",
+    "motion": "pulsing high-dimensional wireframe nodes shifting slowly"
   },
-  "generated_at": "2026-12-06T05:30:10.762306+00:00"
+  "generated_at": "2026-12-07T05:53:15.436924+00:00"
 }
