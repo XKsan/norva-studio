@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261208-ART",
-  "category": "ART",
-  "title_en": "The Accidental Blues of Ultramarine",
-  "title_zh": "群青的意外蔚蓝",
-  "reveal_en": "Renaissance painters reserved ultramarine blue for sacred garments because it was ground from lapis lazuli imported exclusively from a single remote valley in Afghanistan, making it more expensive than gold.",
-  "reveal_zh": "文艺复兴时期的画家将群青蓝留给神圣的服饰，因为它是用独家进口自阿富汗偏远山谷的青金石研磨而成的，其价值比黄金还要昂贵。",
-  "meaning_en": "It reminds us that the history of human art is deeply tethered to the physical geography of our planet.",
-  "meaning_zh": "它提醒我们，人类艺术史与我们星球的物理地理紧密相连。",
+  "id": "OT-20261208-TIME",
+  "category": "TIME",
+  "title_en": "The Earth is Slowing Down",
+  "title_zh": "地球的自转正在变慢",
+  "reveal_en": "Tidal friction from the Moon's gravitational pull is gradually slowing Earth's rotation, making our days fractionally longer by about 1.7 milliseconds every century.",
+  "reveal_zh": "月球引力产生的潮汐摩擦正在逐渐减慢地球的自转速度，使我们的每一天每隔一个世纪就会延长约1.7毫秒。",
+  "meaning_en": "This subtle deceleration reminds us that time is not an absolute constant, but a dynamic rhythm shaped by cosmic interactions.",
+  "meaning_zh": "这种微妙的减速提醒我们，时间并非绝对常量，而是由宇宙相互作用塑造的动态节奏。",
   "visual": {
-    "theme": "art",
-    "color": "#123456",
-    "motion": "Slow horizontal pan across a deep blue pigment texture with shifting light highlights."
+    "theme": "time",
+    "color": "#1C2833",
+    "motion": "Slow orbital rotation with a fading glowing lunar edge"
   },
-  "generated_at": "2026-12-08T01:27:21.368545+00:00"
+  "generated_at": "2026-12-08T09:34:33.567313+00:00"
 }
