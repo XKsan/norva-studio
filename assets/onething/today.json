@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261207-AI",
-  "category": "AI",
-  "title_en": "AI Hallucinations Reveal Hidden Geometry",
-  "title_zh": "人工智能幻觉揭示隐藏几何学",
-  "reveal_en": "When large language models hallucinate, their internal activation states trace paths through a high-dimensional space that mirror the abstract topology of human semantic concepts rather than random noise.",
-  "reveal_zh": "当大语言模型产生幻觉时，其内部激活状态在高维空间中勾勒出的路径，映射出人类语义概念的抽象拓扑结构，而非随机噪声。",
-  "meaning_en": "This shifts our view of artificial errors from mere system bugs to structural echoes of how thought itself is geometrically organized.",
-  "meaning_zh": "这改变了我们将人工智能错误视作单纯系统漏洞的看法，转而认识到它是思维本身几何组织形式的结构性回响。",
+  "id": "OT-20261208-ART",
+  "category": "ART",
+  "title_en": "The Accidental Blues of Ultramarine",
+  "title_zh": "群青的意外蔚蓝",
+  "reveal_en": "Renaissance painters reserved ultramarine blue for sacred garments because it was ground from lapis lazuli imported exclusively from a single remote valley in Afghanistan, making it more expensive than gold.",
+  "reveal_zh": "文艺复兴时期的画家将群青蓝留给神圣的服饰，因为它是用独家进口自阿富汗偏远山谷的青金石研磨而成的，其价值比黄金还要昂贵。",
+  "meaning_en": "It reminds us that the history of human art is deeply tethered to the physical geography of our planet.",
+  "meaning_zh": "它提醒我们，人类艺术史与我们星球的物理地理紧密相连。",
   "visual": {
-    "theme": "ai",
-    "color": "#4A0E4E",
-    "motion": "pulsing high-dimensional wireframe nodes shifting slowly"
+    "theme": "art",
+    "color": "#123456",
+    "motion": "Slow horizontal pan across a deep blue pigment texture with shifting light highlights."
   },
-  "generated_at": "2026-12-07T05:53:15.436924+00:00"
+  "generated_at": "2026-12-08T01:27:21.368545+00:00"
 }
