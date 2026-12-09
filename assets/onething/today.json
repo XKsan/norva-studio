@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261208-TIME",
-  "category": "TIME",
-  "title_en": "The Earth is Slowing Down",
-  "title_zh": "地球的自转正在变慢",
-  "reveal_en": "Tidal friction from the Moon's gravitational pull is gradually slowing Earth's rotation, making our days fractionally longer by about 1.7 milliseconds every century.",
-  "reveal_zh": "月球引力产生的潮汐摩擦正在逐渐减慢地球的自转速度，使我们的每一天每隔一个世纪就会延长约1.7毫秒。",
-  "meaning_en": "This subtle deceleration reminds us that time is not an absolute constant, but a dynamic rhythm shaped by cosmic interactions.",
-  "meaning_zh": "这种微妙的减速提醒我们，时间并非绝对常量，而是由宇宙相互作用塑造的动态节奏。",
+  "id": "OT-20261209-HUMAN",
+  "category": "HUMAN",
+  "title_en": "Your Bones Are Constantly Glowing",
+  "title_zh": "你的骨骼一直在发出微光",
+  "reveal_en": "The human skeleton continuously emits a faint luminescence called biophoton emission, produced by metabolic chemical reactions inside living cells that release ultra-weak particles of light.",
+  "reveal_zh": "人类骨骼会持续释放一种被称为生物光子发射的微弱发光现象，这是由活细胞内部释放出超微弱光粒子的代谢化学反应产生的。",
+  "meaning_en": "It reveals that our biological bodies are literally sources of light, bridging life and luminescence.",
+  "meaning_zh": "它揭示了我们的肉体字面意义上就是光源，在生命与发光现象之间架起了桥梁。",
   "visual": {
-    "theme": "time",
-    "color": "#1C2833",
-    "motion": "Slow orbital rotation with a fading glowing lunar edge"
+    "theme": "human",
+    "color": "#e0f2fe",
+    "motion": "subtle flickering pulses"
   },
-  "generated_at": "2026-12-08T09:34:33.567313+00:00"
+  "generated_at": "2026-12-09T09:14:29.999498+00:00"
 }
