@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261210-CULTURE",
-  "category": "CULTURE",
-  "title_en": "The Library of Unfinished Books",
-  "title_zh": "未完成图书图书馆",
-  "reveal_en": "A unique public library in Norway collects only unpublished manuscripts written by authors from around the world, locking them away unread until the year 2114.",
-  "reveal_zh": "挪威的一家独特公共图书馆只收集世界各地作家未出版的手稿，并将它们锁起来不予阅读，直到2114年才公开。",
-  "meaning_en": "It shifts our relationship with creation, treating future readers as an audience for art that exists purely in potential today.",
-  "meaning_zh": "它改变了我们与创作的关系，将未来的读者视为欣赏今天仅以潜力存在的艺术的观众。",
+  "id": "OT-20261211-COSMOS",
+  "category": "COSMOS",
+  "title_en": "Stellar Music of Pulsars",
+  "title_zh": "脉冲星的恒星交响乐",
+  "reveal_en": "Pulsars are highly magnetized, rotating neutron stars that emit beams of electromagnetic radiation, sweeping across space like cosmic lighthouses and ticking with such extreme regularity that they can be used as interstellar clocks.",
+  "reveal_zh": "脉冲星是高度磁化的旋转中子星，会发射出电磁辐射束，像宇宙灯塔一样扫过太空，其规律性极高，甚至可以用作星际时钟。",
+  "meaning_en": "Transforming the quiet void into a rhythmic cosmic landscape, pulsars prove that the universe keeps absolute time through the haunting whispers of collapsed dead stars.",
+  "meaning_zh": "脉冲星将寂静的虚空转化为有节奏的宇宙景观，证明了宇宙通过坍缩死星令人回味的低语来保持绝对的时间。",
   "visual": {
-    "theme": "culture",
-    "color": "#2c3e50",
-    "motion": "subtle panning across darkened wooden shelves with faint light catches"
+    "theme": "cosmos",
+    "color": "#1a103c",
+    "motion": "pulse"
   },
-  "generated_at": "2026-12-10T12:41:21.094899+00:00"
+  "generated_at": "2026-12-11T13:22:32.521698+00:00"
 }
