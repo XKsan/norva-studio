@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261211-COSMOS",
-  "category": "COSMOS",
-  "title_en": "Stellar Music of Pulsars",
-  "title_zh": "脉冲星的恒星交响乐",
-  "reveal_en": "Pulsars are highly magnetized, rotating neutron stars that emit beams of electromagnetic radiation, sweeping across space like cosmic lighthouses and ticking with such extreme regularity that they can be used as interstellar clocks.",
-  "reveal_zh": "脉冲星是高度磁化的旋转中子星，会发射出电磁辐射束，像宇宙灯塔一样扫过太空，其规律性极高，甚至可以用作星际时钟。",
-  "meaning_en": "Transforming the quiet void into a rhythmic cosmic landscape, pulsars prove that the universe keeps absolute time through the haunting whispers of collapsed dead stars.",
-  "meaning_zh": "脉冲星将寂静的虚空转化为有节奏的宇宙景观，证明了宇宙通过坍缩死星令人回味的低语来保持绝对的时间。",
+  "id": "OT-20261212-LIFE",
+  "category": "LIFE",
+  "title_en": "Plants Hear Running Water",
+  "title_zh": "植物能听见流水声",
+  "reveal_en": "Roots can acoustically detect the vibrations of water flowing underground and actively grow toward the sound to find hydration.",
+  "reveal_zh": "植物的根系能够通过声音探测到地下流水的振动，并主动向着声音的方向生长以寻找水分。",
+  "meaning_en": "This acoustic sensitivity reveals that plant perception extends far beyond touch and chemical signals into the realm of hearing.",
+  "meaning_zh": "这种对声音的敏感表明，植物的感知能力早已超越了触觉和化学信号，延伸到了听觉领域。",
   "visual": {
-    "theme": "cosmos",
-    "color": "#1a103c",
-    "motion": "pulse"
+    "theme": "life",
+    "color": "#2E8B57",
+    "motion": "gentle pulsing roots reaching toward a soft wave of sound"
   },
-  "generated_at": "2026-12-11T13:22:32.521698+00:00"
+  "generated_at": "2026-12-12T13:27:44.674754+00:00"
 }
