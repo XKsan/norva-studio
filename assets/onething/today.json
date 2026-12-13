@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261212-LIFE",
-  "category": "LIFE",
-  "title_en": "Plants Hear Running Water",
-  "title_zh": "植物能听见流水声",
-  "reveal_en": "Roots can acoustically detect the vibrations of water flowing underground and actively grow toward the sound to find hydration.",
-  "reveal_zh": "植物的根系能够通过声音探测到地下流水的振动，并主动向着声音的方向生长以寻找水分。",
-  "meaning_en": "This acoustic sensitivity reveals that plant perception extends far beyond touch and chemical signals into the realm of hearing.",
-  "meaning_zh": "这种对声音的敏感表明，植物的感知能力早已超越了触觉和化学信号，延伸到了听觉领域。",
+  "id": "OT-20261213-SCIENCE",
+  "category": "SCIENCE",
+  "title_en": "Glass That Never Rests",
+  "title_zh": "从未真正静止的玻璃",
+  "reveal_en": "Glass is an amorphous solid that flows ever so slowly over centuries, meaning old cathedral windows are thicker at the bottom than at the top.",
+  "reveal_zh": "玻璃是一种无定形固体，在数个世纪里会以极缓慢的速度流动，这意味着古老大教堂的窗户玻璃底部比顶部更厚。",
+  "meaning_en": "It reveals that even rigid solids are actually slow-moving fluids when viewed across vast stretches of time.",
+  "meaning_zh": "它揭示了即使是坚硬的固体，在漫长的时间跨度下其实也是缓慢流动的液体。",
   "visual": {
-    "theme": "life",
-    "color": "#2E8B57",
-    "motion": "gentle pulsing roots reaching toward a soft wave of sound"
+    "theme": "science",
+    "color": "#4A6B82",
+    "motion": "subtle downward drift"
   },
-  "generated_at": "2026-12-12T13:27:44.674754+00:00"
+  "generated_at": "2026-12-13T11:23:07.978418+00:00"
 }
