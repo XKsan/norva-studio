@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261214-AI",
-  "category": "AI",
-  "title_en": "Neural Networks See Prime Numbers",
-  "title_zh": "神经网络能看见质数",
-  "reveal_en": "When trained on basic arithmetic, deep neural networks spontaneously develop internal representations that explicitly encode prime number divisibility without any explicit programming.",
-  "reveal_zh": "当接受基础算术训练时，深度神经网络会自发形成显式编码质数整除性的内部表征，而无需任何明确的编程。",
-  "meaning_en": "It shows that artificial minds independently discover fundamental mathematical order from raw data.",
-  "meaning_zh": "这表明人工大脑能够从原始数据中独立发现基本的数学秩序。",
+  "id": "OT-20261215-LIFE",
+  "category": "LIFE",
+  "title_en": "Fungi Manipulate Insect Minds",
+  "title_zh": "真菌操纵昆虫大脑",
+  "reveal_en": "Oryziceps and Ophiocordyceps fungi infect ants and hijack their central nervous systems, compelling them to climb vegetation and lock their jaws onto leaves before killing them to spore.",
+  "reveal_zh": "虫草属真菌会感染蚂蚁并劫持其核心神经系统，迫使它们爬上植物并将大颚死死锁在叶片上，随后将其杀死以释放孢子。",
+  "meaning_en": "This parasite reminds us that evolution can construct behaviors more complex and alien than any human fiction.",
+  "meaning_zh": "这种寄生现象提醒我们，进化能够构建出比任何人类虚构故事更加复杂和异质的行为方式。",
   "visual": {
-    "theme": "ai",
-    "color": "#10B981",
-    "motion": "pulsing neural lattice nodes forming geometric prime number alignments"
+    "theme": "life",
+    "color": "#4A6B35",
+    "motion": "slow vertical climb and spore release"
   },
-  "generated_at": "2026-12-14T12:06:57.536805+00:00"
+  "generated_at": "2026-12-15T18:00:38.301735+00:00"
 }
