@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261215-LIFE",
-  "category": "LIFE",
-  "title_en": "Fungi Manipulate Insect Minds",
-  "title_zh": "真菌操纵昆虫大脑",
-  "reveal_en": "Oryziceps and Ophiocordyceps fungi infect ants and hijack their central nervous systems, compelling them to climb vegetation and lock their jaws onto leaves before killing them to spore.",
-  "reveal_zh": "虫草属真菌会感染蚂蚁并劫持其核心神经系统，迫使它们爬上植物并将大颚死死锁在叶片上，随后将其杀死以释放孢子。",
-  "meaning_en": "This parasite reminds us that evolution can construct behaviors more complex and alien than any human fiction.",
-  "meaning_zh": "这种寄生现象提醒我们，进化能够构建出比任何人类虚构故事更加复杂和异质的行为方式。",
+  "id": "OT-20261216-ART",
+  "category": "ART",
+  "title_en": "Inks That Consume Themselves",
+  "title_zh": "会自我吞噬的墨水",
+  "reveal_en": "Certain historical iron gall inks manufactured centuries ago were chemically formulated with excess acid, causing them to slowly eat through the paper parchment from the back to the front over hundreds of years.",
+  "reveal_zh": "几个世纪前制造的某些历史铁倍半儿墨水在化学配方中含有过量酸分，导致它们在数百年的时间里从纸张羊皮纸的背面慢慢腐蚀穿透到正面。",
+  "meaning_en": "This destructive chemical property reminds us that preservation is often a silent race against the very materials creators chose to immortalize their work.",
+  "meaning_zh": "这种破坏性的化学特性提醒我们，保护往往是对创作者用来永垂不朽作品的材料本身的一场无声较量。",
   "visual": {
-    "theme": "life",
-    "color": "#4A6B35",
-    "motion": "slow vertical climb and spore release"
+    "theme": "art",
+    "color": "#8b4513",
+    "motion": "Slowly fading brown ink lines dissolving into a textured parchment background"
   },
-  "generated_at": "2026-12-15T18:00:38.301735+00:00"
+  "generated_at": "2026-12-16T10:52:34.712083+00:00"
 }
