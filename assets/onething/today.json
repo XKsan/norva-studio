@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261216-ART",
-  "category": "ART",
-  "title_en": "Inks That Consume Themselves",
-  "title_zh": "会自我吞噬的墨水",
-  "reveal_en": "Certain historical iron gall inks manufactured centuries ago were chemically formulated with excess acid, causing them to slowly eat through the paper parchment from the back to the front over hundreds of years.",
-  "reveal_zh": "几个世纪前制造的某些历史铁倍半儿墨水在化学配方中含有过量酸分，导致它们在数百年的时间里从纸张羊皮纸的背面慢慢腐蚀穿透到正面。",
-  "meaning_en": "This destructive chemical property reminds us that preservation is often a silent race against the very materials creators chose to immortalize their work.",
-  "meaning_zh": "这种破坏性的化学特性提醒我们，保护往往是对创作者用来永垂不朽作品的材料本身的一场无声较量。",
+  "id": "OT-20261217-HUMAN",
+  "category": "HUMAN",
+  "title_en": "Your Brain Maps Abstract Concepts",
+  "title_zh": "你的大脑绘制抽象概念地图",
+  "reveal_en": "Functional MRI scans reveal that the human brain uses the same physical neural grid to navigate physical spatial coordinates and abstract conceptual knowledge.",
+  "reveal_zh": "功能性磁共振成像显示，人类大脑使用相同的物理神经网格来导航物理空间坐标和抽象概念知识。",
+  "meaning_en": "It shows that our higher thinking evolved directly from how we navigate physical space.",
+  "meaning_zh": "这表明我们的高级思维直接演化自我们在物理空间中导航的方式。",
   "visual": {
-    "theme": "art",
-    "color": "#8b4513",
-    "motion": "Slowly fading brown ink lines dissolving into a textured parchment background"
+    "theme": "human",
+    "color": "#3B82F6",
+    "motion": "pulsing neural grid shifting from physical coordinates to abstract concepts"
   },
-  "generated_at": "2026-12-16T10:52:34.712083+00:00"
+  "generated_at": "2026-12-17T04:25:51.051777+00:00"
 }
