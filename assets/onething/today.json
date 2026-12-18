@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261217-HUMAN",
-  "category": "HUMAN",
-  "title_en": "Your Brain Maps Abstract Concepts",
-  "title_zh": "你的大脑绘制抽象概念地图",
-  "reveal_en": "Functional MRI scans reveal that the human brain uses the same physical neural grid to navigate physical spatial coordinates and abstract conceptual knowledge.",
-  "reveal_zh": "功能性磁共振成像显示，人类大脑使用相同的物理神经网格来导航物理空间坐标和抽象概念知识。",
-  "meaning_en": "It shows that our higher thinking evolved directly from how we navigate physical space.",
-  "meaning_zh": "这表明我们的高级思维直接演化自我们在物理空间中导航的方式。",
+  "id": "OT-20261218-CULTURE",
+  "category": "CULTURE",
+  "title_en": "The Silence of Stolen Bells",
+  "title_zh": "被盗钟声的沉默",
+  "reveal_en": "During World War II, the Nazi regime melted down tens of thousands of church bells across Europe for munitions, yet thousands survived unmolested and were stored together, creating a silent repository of bronze history.",
+  "reveal_zh": "在第二次世界大战期间，纳粹政权熔化了欧洲数以万计的教堂钟来制造军火，但仍有数千口钟幸免于难并被集中存放，形成了一个无声的历史青铜库。",
+  "meaning_en": "This silent gathering reveals how physical objects carry the acoustic memory of a civilization across catastrophic history.",
+  "meaning_zh": "这场无声的汇聚展现了物质物体如何在灾难性的历史中承载着文明的声音记忆。",
   "visual": {
-    "theme": "human",
-    "color": "#3B82F6",
-    "motion": "pulsing neural grid shifting from physical coordinates to abstract concepts"
+    "theme": "culture",
+    "color": "#4A5D4E",
+    "motion": "slow metallic glint across a dark bronze texture"
   },
-  "generated_at": "2026-12-17T04:25:51.051777+00:00"
+  "generated_at": "2026-12-18T03:43:28.094534+00:00"
 }
