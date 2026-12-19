@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261218-CULTURE",
-  "category": "CULTURE",
-  "title_en": "The Silence of Stolen Bells",
-  "title_zh": "被盗钟声的沉默",
-  "reveal_en": "During World War II, the Nazi regime melted down tens of thousands of church bells across Europe for munitions, yet thousands survived unmolested and were stored together, creating a silent repository of bronze history.",
-  "reveal_zh": "在第二次世界大战期间，纳粹政权熔化了欧洲数以万计的教堂钟来制造军火，但仍有数千口钟幸免于难并被集中存放，形成了一个无声的历史青铜库。",
-  "meaning_en": "This silent gathering reveals how physical objects carry the acoustic memory of a civilization across catastrophic history.",
-  "meaning_zh": "这场无声的汇聚展现了物质物体如何在灾难性的历史中承载着文明的声音记忆。",
+  "id": "OT-20261219-SCIENCE",
+  "category": "SCIENCE",
+  "title_en": "Quantum Locking Above Superconductors",
+  "title_zh": "超导体上方的量子锁定",
+  "reveal_en": "When a superconductor is cooled below its critical temperature, quantum mechanical effects allow it to lock permanently in mid-air above a magnetic track, defying gravity without physical contact.",
+  "reveal_zh": "当超导体冷却至临界温度以下时，量子力学效应使其能够悬浮于磁轨上方并被永久锁定，在没有物理接触的情况下克服重力。",
+  "meaning_en": "This phenomenon proves that invisible quantum fields can create absolute, frictionless spatial rigidity that ordinary mechanics cannot achieve.",
+  "meaning_zh": "这一现象证明了无形的量子场能够创造出传统力学无法实现的绝对、无摩擦的空间刚性。",
   "visual": {
-    "theme": "culture",
-    "color": "#4A5D4E",
-    "motion": "slow metallic glint across a dark bronze texture"
+    "theme": "science",
+    "color": "#00E5FF",
+    "motion": "smooth levitation"
   },
-  "generated_at": "2026-12-18T03:43:28.094534+00:00"
+  "generated_at": "2026-12-19T03:39:22.111728+00:00"
 }
