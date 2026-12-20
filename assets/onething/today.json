@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261219-SCIENCE",
-  "category": "SCIENCE",
-  "title_en": "Quantum Locking Above Superconductors",
-  "title_zh": "超导体上方的量子锁定",
-  "reveal_en": "When a superconductor is cooled below its critical temperature, quantum mechanical effects allow it to lock permanently in mid-air above a magnetic track, defying gravity without physical contact.",
-  "reveal_zh": "当超导体冷却至临界温度以下时，量子力学效应使其能够悬浮于磁轨上方并被永久锁定，在没有物理接触的情况下克服重力。",
-  "meaning_en": "This phenomenon proves that invisible quantum fields can create absolute, frictionless spatial rigidity that ordinary mechanics cannot achieve.",
-  "meaning_zh": "这一现象证明了无形的量子场能够创造出传统力学无法实现的绝对、无摩擦的空间刚性。",
+  "id": "OT-20261220-TIME",
+  "category": "TIME",
+  "title_en": "The Leap Seconds of Earth",
+  "title_zh": "地球的闰秒调整",
+  "reveal_en": "Coordinated Universal Time occasionally requires extra inserted seconds to synchronize our atomic clocks with Earth's slowing rotation.",
+  "reveal_zh": "协调世界时偶尔需要插入额外的秒数，以便将我们的原子钟与地球变慢的自转同步。",
+  "meaning_en": "This reminder shows that our precise human technology must constantly negotiate with the messy, variable rhythms of the physical universe.",
+  "meaning_zh": "这提醒我们，人类精确的技术必须不断与物理宇宙杂乱而多变的节奏进行协调。",
   "visual": {
-    "theme": "science",
-    "color": "#00E5FF",
-    "motion": "smooth levitation"
+    "theme": "time",
+    "color": "#1F2937",
+    "motion": "A subtle stutter in a sweeping clock hand, revealing a hidden fractional tick."
   },
-  "generated_at": "2026-12-19T03:39:22.111728+00:00"
+  "generated_at": "2026-12-20T03:23:55.486058+00:00"
 }
