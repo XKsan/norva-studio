@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261220-TIME",
-  "category": "TIME",
-  "title_en": "The Leap Seconds of Earth",
-  "title_zh": "地球的闰秒调整",
-  "reveal_en": "Coordinated Universal Time occasionally requires extra inserted seconds to synchronize our atomic clocks with Earth's slowing rotation.",
-  "reveal_zh": "协调世界时偶尔需要插入额外的秒数，以便将我们的原子钟与地球变慢的自转同步。",
-  "meaning_en": "This reminder shows that our precise human technology must constantly negotiate with the messy, variable rhythms of the physical universe.",
-  "meaning_zh": "这提醒我们，人类精确的技术必须不断与物理宇宙杂乱而多变的节奏进行协调。",
+  "id": "OT-20261221-COSMOS",
+  "category": "COSMOS",
+  "title_en": "Starlight Echoes From Ancient Worlds",
+  "title_zh": "来自远古世界的星光回响",
+  "reveal_en": "When we gaze at distant stars, we are not seeing them as they are now, but as they were when their light first began its journey across the vast expanse of space.",
+  "reveal_zh": "当我们凝视遥远的恒星时，看到的并非它们现在的模样，而是它们的光芒开始跨越广袤太空之旅时的样子。",
+  "meaning_en": "This time delay transforms every clear night sky into a literal historical archive of the universe.",
+  "meaning_zh": "这种时间差将每一个晴朗的夜空变成了宇宙真实的明文历史档案。",
   "visual": {
-    "theme": "time",
-    "color": "#1F2937",
-    "motion": "A subtle stutter in a sweeping clock hand, revealing a hidden fractional tick."
+    "theme": "cosmos",
+    "color": "#1b263b",
+    "motion": "Slow gentle starlight twinkling"
   },
-  "generated_at": "2026-12-20T03:23:55.486058+00:00"
+  "generated_at": "2026-12-21T03:43:55.514634+00:00"
 }
