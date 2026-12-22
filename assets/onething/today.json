@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261221-COSMOS",
-  "category": "COSMOS",
-  "title_en": "Starlight Echoes From Ancient Worlds",
-  "title_zh": "来自远古世界的星光回响",
-  "reveal_en": "When we gaze at distant stars, we are not seeing them as they are now, but as they were when their light first began its journey across the vast expanse of space.",
-  "reveal_zh": "当我们凝视遥远的恒星时，看到的并非它们现在的模样，而是它们的光芒开始跨越广袤太空之旅时的样子。",
-  "meaning_en": "This time delay transforms every clear night sky into a literal historical archive of the universe.",
-  "meaning_zh": "这种时间差将每一个晴朗的夜空变成了宇宙真实的明文历史档案。",
+  "id": "OT-20261222-ART",
+  "category": "ART",
+  "title_en": "Invisible Brushstrokes of Rembrandt",
+  "title_zh": "伦勃朗的隐形笔触",
+  "reveal_en": "Rembrandt created his luminous impasto textures by mixing ground fish scales into his oil paints, harnessing organic guanine crystals to catch and reflect light in ways traditional pigments could not.",
+  "reveal_zh": "伦勃朗通过将磨碎的鱼鳞混入油画颜料中来营造明亮的厚涂质感，利用有机鸟嘌呤晶体以传统颜料无法做到的方式捕捉和反射光线。",
+  "meaning_en": "This physical secret transforms how we view master canvases, revealing art as an intricate fusion of chemistry and vision.",
+  "meaning_zh": "这个物质层面的秘密改变了我们看待大师画布的方式，揭示了艺术是化学与视觉的精妙融合。",
   "visual": {
-    "theme": "cosmos",
-    "color": "#1b263b",
-    "motion": "Slow gentle starlight twinkling"
+    "theme": "art",
+    "color": "#C5A059",
+    "motion": "shimmering pearlescent particles drifting softly across a dark golden surface"
   },
-  "generated_at": "2026-12-21T03:43:55.514634+00:00"
+  "generated_at": "2026-12-22T05:18:00.119071+00:00"
 }
