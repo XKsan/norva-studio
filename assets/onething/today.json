@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261222-ART",
-  "category": "ART",
-  "title_en": "Invisible Brushstrokes of Rembrandt",
-  "title_zh": "伦勃朗的隐形笔触",
-  "reveal_en": "Rembrandt created his luminous impasto textures by mixing ground fish scales into his oil paints, harnessing organic guanine crystals to catch and reflect light in ways traditional pigments could not.",
-  "reveal_zh": "伦勃朗通过将磨碎的鱼鳞混入油画颜料中来营造明亮的厚涂质感，利用有机鸟嘌呤晶体以传统颜料无法做到的方式捕捉和反射光线。",
-  "meaning_en": "This physical secret transforms how we view master canvases, revealing art as an intricate fusion of chemistry and vision.",
-  "meaning_zh": "这个物质层面的秘密改变了我们看待大师画布的方式，揭示了艺术是化学与视觉的精妙融合。",
+  "id": "OT-20261223-NATURE",
+  "category": "NATURE",
+  "title_en": "Forests Have Underground Firebreaks",
+  "title_zh": "森林拥有地下防火墙",
+  "reveal_en": "Certain ecosystems possess ancient peat layers beneath the soil that naturally smolder for years, acting as slow ecological regulators that clear out competing underbrush without scorching the towering canopy above.",
+  "reveal_zh": "某些生态系统的土壤下方拥有古老的泥炭层，能够自然阴燃多年，作为缓慢的生态调节器，在不烧焦上方参天树冠的情况下清除竞争性的下层灌木。",
+  "meaning_en": "This reveals that the most enduring ecological resilience often happens out of sight beneath our feet.",
+  "meaning_zh": "这表明最具持久力的生态韧性往往发生在人类视线之外的脚下。",
   "visual": {
-    "theme": "art",
-    "color": "#C5A059",
-    "motion": "shimmering pearlescent particles drifting softly across a dark golden surface"
+    "theme": "nature",
+    "color": "#8b4513",
+    "motion": "Subtle pulsing ember glow beneath a dark soil texture."
   },
-  "generated_at": "2026-12-22T05:18:00.119071+00:00"
+  "generated_at": "2026-12-23T04:34:26.027571+00:00"
 }
