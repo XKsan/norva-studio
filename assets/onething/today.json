@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261223-NATURE",
-  "category": "NATURE",
-  "title_en": "Forests Have Underground Firebreaks",
-  "title_zh": "森林拥有地下防火墙",
-  "reveal_en": "Certain ecosystems possess ancient peat layers beneath the soil that naturally smolder for years, acting as slow ecological regulators that clear out competing underbrush without scorching the towering canopy above.",
-  "reveal_zh": "某些生态系统的土壤下方拥有古老的泥炭层，能够自然阴燃多年，作为缓慢的生态调节器，在不烧焦上方参天树冠的情况下清除竞争性的下层灌木。",
-  "meaning_en": "This reveals that the most enduring ecological resilience often happens out of sight beneath our feet.",
-  "meaning_zh": "这表明最具持久力的生态韧性往往发生在人类视线之外的脚下。",
+  "id": "OT-20261224-SCIENCE",
+  "category": "SCIENCE",
+  "title_en": "Supercooled Water Refuses to Freeze",
+  "title_zh": "过冷水拒绝结冰",
+  "reveal_en": "Pure water can remain in liquid form even when cooled significantly below zero degrees Celsius, until a single microscopic disturbance instantly triggers a rapid crystallization cascade.",
+  "reveal_zh": "纯净水即使在显著低于摄氏零度的温度下仍能保持液态，直到一个微小的扰动瞬间引发快速的结晶级联反应。",
+  "meaning_en": "It demonstrates how systems can remain poised in unstable equilibrium until a tiny trigger sparks radical transformation.",
+  "meaning_zh": "它展示了系统如何在不稳定的平衡状态中维持，直到微小的触发点引发彻底的转变。",
   "visual": {
-    "theme": "nature",
-    "color": "#8b4513",
-    "motion": "Subtle pulsing ember glow beneath a dark soil texture."
+    "theme": "science",
+    "color": "#38bdf8",
+    "motion": "crystal lattice forming rapidly across a clear fluid"
   },
-  "generated_at": "2026-12-23T04:34:26.027571+00:00"
+  "generated_at": "2026-12-24T04:40:17.665751+00:00"
 }
