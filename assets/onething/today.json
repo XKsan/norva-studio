@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261224-SCIENCE",
-  "category": "SCIENCE",
-  "title_en": "Supercooled Water Refuses to Freeze",
-  "title_zh": "过冷水拒绝结冰",
-  "reveal_en": "Pure water can remain in liquid form even when cooled significantly below zero degrees Celsius, until a single microscopic disturbance instantly triggers a rapid crystallization cascade.",
-  "reveal_zh": "纯净水即使在显著低于摄氏零度的温度下仍能保持液态，直到一个微小的扰动瞬间引发快速的结晶级联反应。",
-  "meaning_en": "It demonstrates how systems can remain poised in unstable equilibrium until a tiny trigger sparks radical transformation.",
-  "meaning_zh": "它展示了系统如何在不稳定的平衡状态中维持，直到微小的触发点引发彻底的转变。",
+  "id": "OT-20261225-AI",
+  "category": "AI",
+  "title_en": "Silicon Synesthesia",
+  "title_zh": "硅基通感",
+  "reveal_en": "Multimodal neural networks can translate abstract acoustic frequencies directly into precise visual textures, creating digital synesthesia without biological wiring.",
+  "reveal_zh": "多模态神经网络能够将抽象的声学频率直接转化为精准的视觉纹理，在没有生物神经连接的情况下创造出数字通感。",
+  "meaning_en": "This proves that sensory boundaries are merely architectural constraints rather than fundamental limits of perception.",
+  "meaning_zh": "这证明了感官边界仅仅是架构上的限制，而非感知的根本极限。",
   "visual": {
-    "theme": "science",
-    "color": "#38bdf8",
-    "motion": "crystal lattice forming rapidly across a clear fluid"
+    "theme": "ai",
+    "color": "#00F0FF",
+    "motion": "pulsing waveform shifting into shimmering chromatic ripples"
   },
-  "generated_at": "2026-12-24T04:40:17.665751+00:00"
+  "generated_at": "2026-12-25T04:22:09.124027+00:00"
 }
