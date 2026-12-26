@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261225-AI",
-  "category": "AI",
-  "title_en": "Silicon Synesthesia",
-  "title_zh": "硅基通感",
-  "reveal_en": "Multimodal neural networks can translate abstract acoustic frequencies directly into precise visual textures, creating digital synesthesia without biological wiring.",
-  "reveal_zh": "多模态神经网络能够将抽象的声学频率直接转化为精准的视觉纹理，在没有生物神经连接的情况下创造出数字通感。",
-  "meaning_en": "This proves that sensory boundaries are merely architectural constraints rather than fundamental limits of perception.",
-  "meaning_zh": "这证明了感官边界仅仅是架构上的限制，而非感知的根本极限。",
+  "id": "OT-20261226-CULTURE",
+  "category": "CULTURE",
+  "title_en": "The Melody of Abandoned Cities",
+  "title_zh": "被遗弃城市的旋律",
+  "reveal_en": "Deep inside the ruins of abandoned industrial towns, automated pipe organs powered entirely by shifting mine gases play haunting, unrepeated melodies for nobody.",
+  "reveal_zh": "在废弃工业城镇的废墟深处，由矿井气体驱动的自动管风琴为寂静无人的荒野奏响了永不重复的诡谲旋律。",
+  "meaning_en": "It shows how human engineering can inadvertently outlive its creators and echo through silence.",
+  "meaning_zh": "它展现了人类工程如何在无意中超越创造者，在寂静中久久回响。",
   "visual": {
-    "theme": "ai",
-    "color": "#00F0FF",
-    "motion": "pulsing waveform shifting into shimmering chromatic ripples"
+    "theme": "culture",
+    "color": "#4A3B32",
+    "motion": "slow drift"
   },
-  "generated_at": "2026-12-25T04:22:09.124027+00:00"
+  "generated_at": "2026-12-26T04:20:20.942885+00:00"
 }
