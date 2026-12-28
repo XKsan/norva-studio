@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261227-COSMOS",
-  "category": "COSMOS",
-  "title_en": "Diamonds Fall Like Rain",
-  "title_zh": "钻石如雨般落下",
-  "reveal_en": "Deep within the crushing atmospheric pressures of gas giant planets like Saturn and Uranus, methane is stripped of its hydrogen and compressed into solid falling diamonds.",
-  "reveal_zh": "在土星和天王星等气态巨行星压碎一切的大气压深处，甲烷被剥离氢元素，并被压缩成固体下落的钻石。",
-  "meaning_en": "It transforms distant gas giants from barren spheres into surreal realms where precious gems weather across planetary skies.",
-  "meaning_zh": "它将遥远的气态巨行星从荒凉的球体转变为珍贵宝石在行星天空中风化的超现实国度。",
+  "id": "OT-20261228-HUMAN",
+  "category": "HUMAN",
+  "title_en": "The Language of Whistled Hills",
+  "title_zh": "山谷中的口哨语言",
+  "reveal_en": "High in the mountains of Turkey, villagers communicate across deep canyons using a complex whistled version of Turkish that mimics spoken syllables through high-pitched tones.",
+  "reveal_zh": "在土耳其的高山深谷中，村民们使用一种复杂的土耳其语口哨版跨越峡谷交流，通过高音调模仿口语音节。",
+  "meaning_en": "It proves that human communication can seamlessly adapt its acoustic medium to survive extreme geography.",
+  "meaning_zh": "它证明了人类语言可以无缝适应极端地理环境以实现有效沟通。",
   "visual": {
-    "theme": "cosmos",
-    "color": "#1A237E",
-    "motion": "slow downward crystallization drift"
+    "theme": "human",
+    "color": "#2C5E8A",
+    "motion": "gentle sound waves drifting across a misty mountain valley"
   },
-  "generated_at": "2026-12-27T03:58:53.946913+00:00"
+  "generated_at": "2026-12-28T04:28:10.807245+00:00"
 }
