@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261228-HUMAN",
-  "category": "HUMAN",
-  "title_en": "The Language of Whistled Hills",
-  "title_zh": "山谷中的口哨语言",
-  "reveal_en": "High in the mountains of Turkey, villagers communicate across deep canyons using a complex whistled version of Turkish that mimics spoken syllables through high-pitched tones.",
-  "reveal_zh": "在土耳其的高山深谷中，村民们使用一种复杂的土耳其语口哨版跨越峡谷交流，通过高音调模仿口语音节。",
-  "meaning_en": "It proves that human communication can seamlessly adapt its acoustic medium to survive extreme geography.",
-  "meaning_zh": "它证明了人类语言可以无缝适应极端地理环境以实现有效沟通。",
+  "id": "OT-20261229-TIME",
+  "category": "TIME",
+  "title_en": "The Clock That Runs on Earthquakes",
+  "title_zh": "靠地震运转的时钟",
+  "reveal_en": "Seismographs do not just measure the violence of tectonic tremors; historical mechanical seismometers were so sensitive they recorded the ticking of Earth's internal stress long before human instruments could isolate local vibrations.",
+  "reveal_zh": "地震仪不仅测量构造震动的剧烈程度；早期的机械地震仪极其敏感，甚至在人类仪器能够分离出局部震动之前，就已经记录下了地球内部应力的跳动。",
+  "meaning_en": "It reveals that our planet is a restless, rhythmic mechanism constantly whispering its internal strain to the surface.",
+  "meaning_zh": "它表明我们的星球是一个永不停歇、富有韵律的机制，不断向地表诉说着内部的张力。",
   "visual": {
-    "theme": "human",
-    "color": "#2C5E8A",
-    "motion": "gentle sound waves drifting across a misty mountain valley"
+    "theme": "time",
+    "color": "#4A6B82",
+    "motion": "slow rhythmic wave oscillation"
   },
-  "generated_at": "2026-12-28T04:28:10.807245+00:00"
+  "generated_at": "2026-12-29T05:42:40.680079+00:00"
 }
