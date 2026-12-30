@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261229-TIME",
-  "category": "TIME",
-  "title_en": "The Clock That Runs on Earthquakes",
-  "title_zh": "靠地震运转的时钟",
-  "reveal_en": "Seismographs do not just measure the violence of tectonic tremors; historical mechanical seismometers were so sensitive they recorded the ticking of Earth's internal stress long before human instruments could isolate local vibrations.",
-  "reveal_zh": "地震仪不仅测量构造震动的剧烈程度；早期的机械地震仪极其敏感，甚至在人类仪器能够分离出局部震动之前，就已经记录下了地球内部应力的跳动。",
-  "meaning_en": "It reveals that our planet is a restless, rhythmic mechanism constantly whispering its internal strain to the surface.",
-  "meaning_zh": "它表明我们的星球是一个永不停歇、富有韵律的机制，不断向地表诉说着内部的张力。",
+  "id": "OT-20261230-ART",
+  "category": "ART",
+  "title_en": "The Spectral Colors of Ancient Glass",
+  "title_zh": "古老玻璃的光谱幽灵",
+  "reveal_en": "Buried Roman glass undergoes centuries of chemical weathering, forming microscopic silicate layers that split light into iridescent rainbow hues like butterfly wings.",
+  "reveal_zh": "埋藏在地下的罗马玻璃经历了几个世纪的化学风化，形成了微观的硅酸盐层，将光线分裂成类似蝴蝶翅膀的彩虹色调。",
+  "meaning_en": "Decay becomes creation when time itself acts as an artisan, transforming shattered fragments into living prisms.",
+  "meaning_zh": "当时间本身成为工匠时，腐朽便化为了创造，将破碎的碎片变成了活生生的棱镜。",
   "visual": {
-    "theme": "time",
-    "color": "#4A6B82",
-    "motion": "slow rhythmic wave oscillation"
+    "theme": "art",
+    "color": "#4A7C59",
+    "motion": "slow shimmering iridescence shifting across a translucent surface"
   },
-  "generated_at": "2026-12-29T05:42:40.680079+00:00"
+  "generated_at": "2026-12-30T04:42:53.188501+00:00"
 }
