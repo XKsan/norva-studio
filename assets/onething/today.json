@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261230-ART",
-  "category": "ART",
-  "title_en": "The Spectral Colors of Ancient Glass",
-  "title_zh": "古老玻璃的光谱幽灵",
-  "reveal_en": "Buried Roman glass undergoes centuries of chemical weathering, forming microscopic silicate layers that split light into iridescent rainbow hues like butterfly wings.",
-  "reveal_zh": "埋藏在地下的罗马玻璃经历了几个世纪的化学风化，形成了微观的硅酸盐层，将光线分裂成类似蝴蝶翅膀的彩虹色调。",
-  "meaning_en": "Decay becomes creation when time itself acts as an artisan, transforming shattered fragments into living prisms.",
-  "meaning_zh": "当时间本身成为工匠时，腐朽便化为了创造，将破碎的碎片变成了活生生的棱镜。",
+  "id": "OT-20261231-LIFE",
+  "category": "LIFE",
+  "title_en": "Octopuses Share Genetic Editing",
+  "title_zh": "章鱼共享基因编辑",
+  "reveal_en": "Octopuses and squids can dynamically recode their own messenger RNA on the fly, allowing them to adapt to freezing ocean temperatures without waiting for millions of years of evolutionary DNA mutation.",
+  "reveal_zh": "章鱼和乌贼能够随时动态重编码自身的信使核糖核酸，从而适应冰冷的海洋温度，而无需等待数百万年的演化基因突变。",
+  "meaning_en": "This extraordinary biological hack proves that evolution is not always a slow crawl, but can sometimes be rewritten in real-time.",
+  "meaning_zh": "这一非凡的生物学外挂证明，进化并不总是一个缓慢的过程，有时甚至可以实时重写。",
   "visual": {
-    "theme": "art",
-    "color": "#4A7C59",
-    "motion": "slow shimmering iridescence shifting across a translucent surface"
+    "theme": "life",
+    "color": "#1A5276",
+    "motion": "subtle chromatic shift and pulsing luminescence"
   },
-  "generated_at": "2026-12-30T04:42:53.188501+00:00"
+  "generated_at": "2026-12-31T04:49:00.596240+00:00"
 }
