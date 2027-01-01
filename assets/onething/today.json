@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261231-LIFE",
-  "category": "LIFE",
-  "title_en": "Octopuses Share Genetic Editing",
-  "title_zh": "章鱼共享基因编辑",
-  "reveal_en": "Octopuses and squids can dynamically recode their own messenger RNA on the fly, allowing them to adapt to freezing ocean temperatures without waiting for millions of years of evolutionary DNA mutation.",
-  "reveal_zh": "章鱼和乌贼能够随时动态重编码自身的信使核糖核酸，从而适应冰冷的海洋温度，而无需等待数百万年的演化基因突变。",
-  "meaning_en": "This extraordinary biological hack proves that evolution is not always a slow crawl, but can sometimes be rewritten in real-time.",
-  "meaning_zh": "这一非凡的生物学外挂证明，进化并不总是一个缓慢的过程，有时甚至可以实时重写。",
+  "id": "OT-20270101-SCIENCE",
+  "category": "SCIENCE",
+  "title_en": "Sound Can Extinguish Fire",
+  "title_zh": "声音可以扑灭火焰",
+  "reveal_en": "Focused low-frequency acoustic waves can physically displace oxygen surrounding a fire, instantly starving the combustion process without using a drop of water.",
+  "reveal_zh": "定向的低频声波可以物理性地排挤火焰周围的氧气，在不使用一滴水的情况下瞬间剥夺燃烧过程。",
+  "meaning_en": "It proves that invisible vibrations possess tangible mechanical force capable of manipulating elemental destruction.",
+  "meaning_zh": "这证明了看不见的振动拥有能够操控元素毁灭的切实机械力量。",
   "visual": {
-    "theme": "life",
-    "color": "#1A5276",
-    "motion": "subtle chromatic shift and pulsing luminescence"
+    "theme": "science",
+    "color": "#FF4500",
+    "motion": "expanding and contracting sound waves displacing a flickering flame"
   },
-  "generated_at": "2026-12-31T04:49:00.596240+00:00"
+  "generated_at": "2027-01-01T05:04:44.632682+00:00"
 }
