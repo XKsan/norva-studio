@@ -1,16 +1,16 @@
 {
-  "id": "OT-20270101-SCIENCE",
-  "category": "SCIENCE",
-  "title_en": "Sound Can Extinguish Fire",
-  "title_zh": "声音可以扑灭火焰",
-  "reveal_en": "Focused low-frequency acoustic waves can physically displace oxygen surrounding a fire, instantly starving the combustion process without using a drop of water.",
-  "reveal_zh": "定向的低频声波可以物理性地排挤火焰周围的氧气，在不使用一滴水的情况下瞬间剥夺燃烧过程。",
-  "meaning_en": "It proves that invisible vibrations possess tangible mechanical force capable of manipulating elemental destruction.",
-  "meaning_zh": "这证明了看不见的振动拥有能够操控元素毁灭的切实机械力量。",
+  "id": "OT-20270102-COSMOS",
+  "category": "COSMOS",
+  "title_en": "Cosmic Rays Paint Pictures",
+  "title_zh": "宇宙射线绘制图像",
+  "reveal_en": "High-energy subatomic particles traveling from deep space constantly strike digital camera sensors on Earth, leaving random bright white streaks and speckles in long exposure astrophotography.",
+  "reveal_zh": "来自深空的高能亚原子粒子不断撞击地球上的数码相机传感器，在长时间曝光的天文摄影中留下随机的亮白条纹和斑点。",
+  "meaning_en": "This invisible bombardment reminds us that our photographic records of the cosmos are physically touched by the universe itself.",
+  "meaning_zh": "这种无形的轰炸提醒我们，我们拍摄的宇宙影像实际上正被宇宙本身所触碰。",
   "visual": {
-    "theme": "science",
-    "color": "#FF4500",
-    "motion": "expanding and contracting sound waves displacing a flickering flame"
+    "theme": "cosmos",
+    "color": "#121826",
+    "motion": "subtle flickering white cosmic ray streaks appearing across a dark starry background"
   },
-  "generated_at": "2027-01-01T05:04:44.632682+00:00"
+  "generated_at": "2027-01-02T04:38:16.101822+00:00"
 }
